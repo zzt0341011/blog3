@@ -453,8 +453,6 @@ vmess://eyJhZGQiOiJxMjQubHVkb3UudXMua2ciLCJhaWQiOiIwIiwiaG9zdCI6ImNtaS02NDQ3NTg0
 vless://f4859fc9-dc44-11ee-b9ba-00505603e70d@172.67.73.241:443?security=tls&sni=st-fr-1.brocdn.com&fp=chrome&type=ws&path=/websocket&host=st-fr-1.brocdn.com&encryption=none#cc263746ad8b4210bfb26d1c7d93a344_@_%F0%9F%86%94@v2ray_configs_pool%60
 vless://a218a675-60e4-4c61-b65b-fd565c400dc9@185.146.173.94:443?security=tls&sni=rsfndc1.cpiforpersia.uk&alpn=http/1.1&fp=chrome&type=ws&path=/2sg8k6ktNBzuCJc1eh1994&host=rsfndc1.cpiforpersia.uk&encryption=none#%F0%9F%94%92%20VL-WS-TLS%20%F0%9F%87%B8%F0%9F%87%AA%20SE-185.146.173.94:443
 vmess://eyJhZGQiOiJzcGVlZC5tYXJpc2FsbmMuY29tIiwiYWlkIjoiMCIsImhvc3QiOiJCQUlVUzMuc3NsMTIueHl6IiwiaWQiOiJiOTM3YTA4OC1iMWFhLTM0NDAtODVhOS0zOTIyZmYyM2M5OTMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2xvdWRmbGFyZS5jb20iLCJwb3J0IjoiMjA5NSIsInBzIjoi8J+HuvCfh7gg576O5Zu9IDA4Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
-vless://a218a675-60e4-4c61-b65b-fd565c400dc9@185.146.173.94:443?security=tls&sni=rsfndc1.cpiforpersia.uk&alpn=http/1.1&fp=chrome&type=ws&path=/2sg8k6ktNBzuCJc1eh1994&host=rsfndc1.cpiforpersia.uk&encryption=none#%F0%9F%86%94@v2ray_configs_pool%60vless://93b99881-df03-4597-9146-0c11e46387f7@141.147.183.49:29876?Telegram=@v2maxx,@v2maxx,@v2maxx,@v2maxx,@v2maxx,@v2maxx&security=tls&sni=cfv.cscfwoker.fun&type=ws&path=/?ed%23%F0%9F%86%94@v2ray_configs_pool%60
-vmess://eyJhZGQiOiJmci0wMS5zbmFuZ3VhLmNvbSIsImFpZCI6IjAiLCJob3N0IjoiZnItMDEuc25hbmd1YS5jb20iLCJpZCI6ImY4MDliMzZkLThkMzYtNDkzNi05ZmMyLTkxMDk5YWNmMTI5OCIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0IjoiODg4MCIsInBzIjoi8J+Hq/Cfh7cg5rOV5Zu9IDA2Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 ```
 
 * * *
