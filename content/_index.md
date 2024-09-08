@@ -4,13 +4,13 @@ Therefore, I provide the v2ray node, which is completely free and can be used as
 
 ## Download VPN Client
 
-- Android download：v2rayNG   hiddify
+- Android：   v2rayNG         hiddify    karing
 
-- Windows Download：v2rayn   hiddify
+- Windows：  v2rayn        hiddify     karing
 
-- MAC Download：  stash    v2box  karing
+- MAC：        stash           v2box        karing
 
-- ios download： shadowrocket  stash  v2box
+- ios：    shadowrocket     stash        v2box
 
 ## Import VPN node
 
