@@ -1,0 +1,4 @@
+baseURL = 'https://getfreevpn.info/'
+languageCode = 'en-us'
+title = 'get free vpn'
+theme='hugo-book'
