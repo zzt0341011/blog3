@@ -10,11 +10,11 @@ Therefore, I provide the v2ray node, which is completely free and can be used as
 
 - MAC：        [stash](https://getfreevpn.info/docs/how-to-use/download-and-use-stash/)           [v2box](https://getfreevpn.info/docs/how-to-use/download-and-use-v2box/)        [karing](https://getfreevpn.info/docs/how-to-use/download-and-use-karing/)
 
-- ios：    shadowrocket     [stash](https://getfreevpn.info/docs/how-to-use/download-and-use-stash/)        [v2box](https://getfreevpn.info/docs/how-to-use/download-and-use-v2box/)   [hiddify](https://getfreevpn.info/docs/how-to-use/download-and-use-hiddify/)
+- ios：    [shadowrocket](https://getfreevpn.info/docs/how-to-use/download-and-use-shadowrocket/)     [stash](https://getfreevpn.info/docs/how-to-use/download-and-use-stash/)        [v2box](https://getfreevpn.info/docs/how-to-use/download-and-use-v2box/)   [hiddify](https://getfreevpn.info/docs/how-to-use/download-and-use-hiddify/)
 
 ## Import VPN node
 
-- Click here for our free vpn node
+- [Click here for our free vpn node](https://getfreevpn.info/docs/how-to-use/free-vpn-node-long-term-update/)
 - After getting the VPN nodes, how to import them into the VPN software
 
 

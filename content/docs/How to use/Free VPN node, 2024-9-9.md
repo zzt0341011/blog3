@@ -1,9 +1,7 @@
 ## Free VPN Node, last updated on September 9, 2024
-- The following are network nodes. You can use them by importing the software. It is completely free.
-- Here are our free VPN nodes
-- After getting the VPN nodes, how to import them into the VPN software
-- Please use the shortcut key ctrl+d to bookmark this website. We will update these VPN nodes for a long time.
-- Last updated on September 9, 2024
+- The following are network nodes, which can be used by importing the software, completely free.
+- How to import VPN software after obtaining VPN nodes
+- Please use the shortcut key ctrl+d to bookmark the URL, because we will update these VPN nodes for a long time
 
 ```
 vless://d7dd3a35-b68b-4992-b319-a85b8a1fc8e5@58.176.95.46:443?encryption=none&security=tls&sni=dns68.putata.eu.org&type=ws&host=dns68.putata.eu.org&path=%2F%3Fed%3D2048fp%3Drandomized#%F0%9F%94%97%20Vauth%20-%202363

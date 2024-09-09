@@ -6,7 +6,7 @@ shadowrocket is an open source vpn software. It is installed on apple phones. It
 
 - Apple mobile phone software, usually downloaded from the Apple App Store
 - If you can't download Shadowrocket on your iPhone
-- To solve this problem first, you can try to pay me 10.00USDT
+- [To solve this problem first, you can try to pay me 10.00USDT](https://getfreevpn.info/docs/how-to-use/use-a-stable-vpn-node/)
 
 
 - [Download from APPstore](https://apps.apple.com/us/app/shadowrocket/id932747118)
