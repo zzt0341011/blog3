@@ -1,4 +1,4 @@
-## 使用速度更快、更加稳定的VPN节点
+## Use a faster and more stable VPN node
 
 If you have higher requirements for the network, you don’t want to use a free VPN, you want to use a faster and more stable **VPN** network node, please contact me!
 - My email address：leeulen60@gmail.com
