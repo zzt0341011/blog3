@@ -12,3 +12,17 @@ Hiddify is an open source VPN software. It has Android, Windows and Mac versions
 - [Network disk download 2](https://drive.filen.io/d/91be60c6-eff5-4881-a006-6be823033649#JOggYfJVnRYO9sKhfdH3SeOGjOvMp1cP)
 
 ## Hiddify import node and use
+
+- The region is changed to Indonesia, and the country cannot be selected
+
+![hiddify0001](https://getfreevpn.info/img/hiddify0001.png)
+
+- Click here to copy the VPN node
+
+![hiddify0003](https://getfreevpn.info/img/hiddify0003.png)
+
+- Click the plus sign on the home page and select pasteboard import
+
+
+
+![hiddify0002](https://getfreevpn.info/img/hiddify0002.png)

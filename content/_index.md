@@ -19,7 +19,7 @@ Therefore, I provide the v2ray node, which is completely free and can be used as
 
 ## Import VPN node
 
-- [Click here for our free vpn node](https://getfreevpn.info/docs/how-to-use/free-vpn-node-long-term-update/)
+- [Click here for our free vpn node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
 - After getting the VPN nodes, how to import them into the VPN software
 
 
