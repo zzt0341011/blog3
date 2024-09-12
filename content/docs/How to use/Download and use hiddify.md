@@ -17,7 +17,7 @@ Hiddify is an open source VPN software. It has Android, Windows and Mac versions
 
 ![hiddify0001](https://getfreevpn.info/img/hiddify0001.png)
 
-- Click here to copy the VPN node
+- [Click here to copy the VPN node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
 
 ![hiddify0003](https://getfreevpn.info/img/hiddify0003.png)
 
