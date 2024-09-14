@@ -1,10 +1,10 @@
 ## Hiddify Introduction
 
-Hiddify is an open source VPN software. It has Android, Windows and Mac versions. It can change the IP address you use to access the Internet. For example, if your country does not support chatgpt, you can use this software. Hiddify is similar to v2rayN, sing-box, clash for window, clash.meta, hiddify, v2box, shadowrocket, karing, surge, stash, etc., but it has many new features. It can hide your identity on the Internet. It is faster than VPN. If you need a more stable and secure network environment, please use a paid network node. Hiddify supports almost all protocols, such as shadowrockets, vmess, vless, reality, Trojan, hysteria2 and other protocols.
+[Hiddify](https://hiddify.com/) is an open source VPN software. It has Android, Windows and Mac versions. It can change the IP address you use to access the Internet. For example, if your country does not support [chatgpt](https://chatgpt.com/), you can use this software. Hiddify is similar to [v2rayN](https://github.com/2dust/v2rayN), sing-box, clash for window, clash.meta, v2box, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), karing, surge, stash, etc., but it has many new features. It can hide your identity on the Internet. It is faster than [VPN](https://nordvpn.com/). If you need a more stable and secure network environment, please use a paid network node. Hiddify supports almost all protocols, such as shadowrockets, vmess, vless, reality, Trojan, hysteria2 and other protocols.
 
 ##  hiddify download
 
-- If you cannot download from Google Play or GitHub, please download from my network disk
+- If you cannot download from [Google Play](https://play.google.com/) or GitHub, please download from my network disk
 
 - [Download from github](https://github.com/hiddify/hiddify-next/releases/download/v2.0.5/Hiddify-Android-universal.apk)
 - [Download from Google Play](https://play.google.com/store/apps/details?id=app.hiddify.com&hl=en_US)
@@ -13,7 +13,7 @@ Hiddify is an open source VPN software. It has Android, Windows and Mac versions
 
 ## Hiddify import node and use
 
-- The region is changed to Indonesia, and the country cannot be selected
+- Change the region to Indonesia, no need to select the country of residence
 
 ![hiddify0001](https://getfreevpn.info/img/hiddify0001.png)
 

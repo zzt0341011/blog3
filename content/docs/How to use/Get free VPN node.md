@@ -1,7 +1,7 @@
 ## Free VPN Node, 2024-9-12
 - The following are network nodes, which can be used by importing the software, completely free.
-- How to import VPN software after obtaining VPN nodes
-- Please use the shortcut key ctrl+d to bookmark the URL, because we will update these VPN nodes for a long time
+- How to import **VPN** software after obtaining VPN nodes
+- Please use the shortcut key ctrl+d to bookmark the URL, because we will update these **VPN** nodes for a long time
 
 ```
 ss://YWVzLTEyOC1nY206NTYwMDNhMDItMzk2Yi00ZDA1LWJiZjUtMTg5MGY1NWI4N2Mz@zf.1010520.shop:19629#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD-NETFLIX%2001

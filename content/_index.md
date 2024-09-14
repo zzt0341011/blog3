@@ -4,7 +4,7 @@ type: docs
 ---
 
 In many countries around the world, people cannot freely access the Internet.For example, Russia, India, Iran, etc.
-Therefore, I provide the v2ray node, which is completely free and can be used as a **VPN**. It is faster and more secure than a **VPN**, protecting your privacy, avoiding identity authentication, and allowing you to evade network tracking and censorship.
+Therefore, I provide [the free vpn node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/), which is completely free and can be used as a **VPN**. It is faster and more secure than a **VPN**, protecting your privacy, avoiding identity authentication, and allowing you to evade network tracking and censorship.
 
 
 ## Download VPN Client
