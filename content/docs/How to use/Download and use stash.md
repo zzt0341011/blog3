@@ -21,6 +21,9 @@ Stash is a VPN software. It has IOS and [MAC versions](https://apps.apple.com/us
 ![stash002](https://getfreevpn.info/img/stash002.png)
 
 - Click to create a link through the service provider
+- [Click here to copy the free vpn node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+
+![hiddify0003](https://getfreevpn.info/img/shadowrocket-import1.png)
 - Then, enter the copied link.
 
 
