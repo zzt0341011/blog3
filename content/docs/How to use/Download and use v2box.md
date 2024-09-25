@@ -9,3 +9,24 @@ v2box is an open source vpn software, it supports Android and Apple phones, it c
 - [Network disk download 2](https://drive.filen.io/d/11268b14-6b24-43c5-a6b5-bd8a1c2f0c65#pwquEqkwKt1ZEX2LAwmefdy4qPK84YoU)
 
 ## v2box import vpn node
+
+- Open the software and click configs
+
+![b2box0003](https://getfreevpn.info/img/v2box0001.jpg)
+
+- Click the QR code in the upper left corner and scan it to import the node
+- The second method is to click the plus sign in the upper right corner and then [copy the node to import](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+
+![v2box0003](https://getfreevpn.info/img/v2box0002.jpg)
+
+- Scan this QR code
+
+![v2box0003](https://getfreevpn.info/img/scan.jpg)
+
+- After the import is successful, click connect to connect
+
+![v2box0003](https://getfreevpn.info/img/v2box0003.jpg)
+
+- Try opening the [Google website](https://www.google.com)
+
+![v2box0003](https://getfreevpn.info/img/v2box0004.jpg)
