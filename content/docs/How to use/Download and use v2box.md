@@ -21,7 +21,7 @@ v2box is an open source vpn software, it supports Android and Apple phones, it c
 
 - Scan this QR code
 
-![v2box0003](https://getfreevpn.info/img/scan.jpg)
+![v2box0003](https://getfreevpn.info/img/scan001.jpg)
 
 - After the import is successful, click connect to connect
 
