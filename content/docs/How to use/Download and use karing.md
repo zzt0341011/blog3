@@ -26,5 +26,8 @@
 
 ![hiddify0003](https://getfreevpn.info/img/karing导入4.png)
 
+- Return to the home page, click the button and connect to the network
 
 
+
+![hiddify0003](https://getfreevpn.info/img/karing导入5.jpg)
