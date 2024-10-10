@@ -1,37 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://getfreevpn.info/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/buttons/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/columns/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/details/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/expand/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/hints/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/mermaid/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/section/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/section/first-page/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/section/second-page/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/tabs/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/categories/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/docs/shortcodes/katex/</loc>
-  </url><url>
-    <loc>https://getfreevpn.info/tags/</loc>
-  </url>
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+  <sitemap>
+    <loc>http://localhost:1313/en/sitemap.xml</loc>
+    
+  </sitemap>
+  
+  <sitemap>
+    <loc>http://localhost:1313/ru/sitemap.xml</loc>
+    
+  </sitemap>
+  
+  <sitemap>
+    <loc>http://localhost:1313/zh/sitemap.xml</loc>
+    
+  </sitemap>
+  
+</sitemapindex>
