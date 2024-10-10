@@ -3,8 +3,13 @@ title: How to get a free vpn
 type: docs
 ---
 
-In many countries around the world, people cannot freely access the Internet.For example, Russia, India, Iran, etc.
-Therefore, I provide [the free vpn node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/), which is completely free and can be used as a **VPN**. It is faster and more secure than a **VPN**, protecting your privacy, avoiding identity authentication, and allowing you to evade network tracking and censorship.
+In many countries around the world, people are unable to freely access the internet. For example, Russia, India, and Iran. Therefore, I provide free VPN nodes that are completely free to use as VPNs. They are faster and more secure than traditional VPNs, protect your privacy, avoid identity verification, and allow you to bypass online tracking and censorship.
+
+Although free VPNs don't cost money, they come with many limitations and risks, such as stealing user information, using hacking techniques, selling user bandwidth, or being unable to access specific websites or apps like YouTube, Facebook, Netflix, Amazon, etc. Of course, this isn't always the case—some free VPNs are quite popular and trusted, such as Proton VPN, TunnelBear VPN, Hide.me, and NordVPN.
+
+Additionally, there are client software programs that allow you to import free VPN nodes or paid nodes to function as VPNs, enabling access to the external internet. There are many such apps, including v2rayNG, v2box, Shadowrocket, Stash, and Hiddify.
+
+Below are some recommended free VPN clients.
 
 
 ## Download VPN Client
