@@ -23,12 +23,12 @@ enableGitInfo = true
 [languages.en]
   languageName = 'English'
   contentDir = 'content.en'
-  weight = 2
+  weight = 1
 
 [languages.ru]
   languageName = 'Russian'
   contentDir = 'content.ru'
-  weight = 1
+  weight = 2
 
 [languages.zh]
   languageName = 'Chinese'
@@ -118,4 +118,8 @@ enableGitInfo = true
 
   # /!\ This is an experimental feature, might be removed or changed at any time
   # (Optional, experimental, default false) Enables a drop-down menu for translations only if a translation is present.
-  # BookTranslatedOnly = true
+  BookTranslatedOnly = true
+
+services:
+  disqus:
+    shortname = getfreevpn
