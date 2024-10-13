@@ -1,0 +1,38 @@
+## Введение в Stash
+
+Stash — это программное обеспечение VPN, доступное для iOS и [macOS](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349). Оно может изменять IP-адрес, который вы используете для доступа к Интернету. Например, если ваша страна не поддерживает [ChatGPT](https://chatgpt.com/), вы можете использовать это программное обеспечение. Stash похоже на v2rayNG, sing-box, clash for window, [clash.meta](https://github.com/MetaCubeX/ClashMetaForAndroid), hiddify, v2box, shadowrocket, karing, surge и др., но у него много новых функций. Оно может скрыть вашу личность в Интернете и быстрее, чем VPN. Если вам нужна более стабильная и безопасная сеть, пожалуйста, используйте платный сетевой узел. Stash поддерживает почти все сетевые прокси-протоколы, такие как [shadowrockets](https://github.com/shadowsocks/shadowsocks-rust), vmess, vless, reality, Trojan, hysteria2 и другие протоколы
+
+## Скачивание Stash
+
+- Программное обеспечение для MAC и iOS обычно скачивается из Apple Store, и стоимость скачивания составляет 3,99 доллара
+
+- [Скачать из App Store](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)
+- Если вы хотите использовать бесплатное программное обеспечение, пожалуйста, используйте v2box или karing
+- Если вам нужна подарочная карта Apple, пожалуйста, нажмите здесь, чтобы купить
+
+## Импорт узла в Stash
+
+- О[ткройте программу и нажмите на настройки в правом нижнем углу](https://bnb.lat/buy/2)
+
+![stash001](https://getfreevpn.info/img/stash001.png)
+
+- Нажмите на Профиль
+
+![stash002](https://getfreevpn.info/img/stash002.png)
+
+- Нажмите, чтобы создать ссылку через поставщика услуг
+- [Нажмите здесь, чтобы скопировать бесплатный узел VPN](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+
+![hiddify0003](https://getfreevpn.info/img/shadowrocket-import1.png)
+- Затем введите скопированную ссылку
+
+
+
+![stash003](https://getfreevpn.info/img/stash003.png)
+
+- Вернитесь на главную страницу и нажмите «Начать», чтобы использовать сеть
+
+![stash004](https://getfreevpn.info/img/stash004.png)
+
+- Хотя Stash мощный, если вы все еще не можете им пользоваться, вы можете попробовать [v2box](https://v2box.pro/), который бесплатный и простой в использовании. Хотя у него одинокая функция, этого вполне достаточно!
+
