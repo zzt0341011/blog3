@@ -6,13 +6,13 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/"
+                hreflang="en"
+                href="http://localhost:1313/docs/How-to-use/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/docs/How-to-use/"
+                hreflang="ru"
+                href="http://localhost:1313/ru/docs/How-to-use/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -22,11 +22,6 @@
   </url><url>
     <loc>http://localhost:1313/zh/docs/How-to-use/Download-and-use-hiddify/</loc>
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-hiddify/"
-                />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -42,11 +37,6 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-karing/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/docs/How-to-use/Download-and-use-karing/"
                 />
@@ -58,11 +48,6 @@
   </url><url>
     <loc>http://localhost:1313/zh/docs/How-to-use/Download-and-use-shadowrocket/</loc>
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-shadowrocket/"
-                />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -78,11 +63,6 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-stash/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/docs/How-to-use/Download-and-use-stash/"
                 />
@@ -94,11 +74,6 @@
   </url><url>
     <loc>http://localhost:1313/zh/docs/How-to-use/Download-and-use-v2box/</loc>
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-v2box/"
-                />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -114,11 +89,6 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-v2rayn/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/docs/How-to-use/Download-and-use-v2rayn/"
                 />
@@ -130,11 +100,6 @@
   </url><url>
     <loc>http://localhost:1313/zh/docs/How-to-use/Download-and-use-v2rayNG/</loc>
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-v2rayNG/"
-                />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -150,11 +115,6 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Get-free-VPN-node/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/docs/How-to-use/Get-free-VPN-node/"
                 />
@@ -166,11 +126,6 @@
   </url><url>
     <loc>http://localhost:1313/zh/docs/How-to-use/Use-a-stable-VPN-node/</loc>
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Use-a-stable-VPN-node/"
-                />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -185,13 +140,13 @@
     <loc>http://localhost:1313/zh/categories/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/categories/"
+                hreflang="en"
+                href="http://localhost:1313/categories/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/categories/"
+                hreflang="ru"
+                href="http://localhost:1313/ru/categories/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -203,13 +158,13 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/"
+                hreflang="en"
+                href="http://localhost:1313/docs/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/docs/"
+                hreflang="ru"
+                href="http://localhost:1313/ru/docs/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -221,13 +176,13 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/"
+                hreflang="en"
+                href="http://localhost:1313/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/"
+                hreflang="ru"
+                href="http://localhost:1313/ru/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -238,13 +193,13 @@
     <loc>http://localhost:1313/zh/tags/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/tags/"
+                hreflang="en"
+                href="http://localhost:1313/tags/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/tags/"
+                hreflang="ru"
+                href="http://localhost:1313/ru/tags/"
                 />
     <xhtml:link
                 rel="alternate"

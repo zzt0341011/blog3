@@ -24,11 +24,6 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-hiddify/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="zh"
                 href="http://localhost:1313/zh/docs/How-to-use/Download-and-use-hiddify/"
                 />
@@ -39,12 +34,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/docs/How-to-use/Download-and-use-karing/</loc>
-    <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-karing/"
-                />
+    <lastmod>2024-10-10T08:48:43+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
@@ -60,11 +50,6 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-shadowrocket/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="zh"
                 href="http://localhost:1313/zh/docs/How-to-use/Download-and-use-shadowrocket/"
                 />
@@ -75,12 +60,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/docs/How-to-use/Download-and-use-stash/</loc>
-    <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-stash/"
-                />
+    <lastmod>2024-10-13T13:47:36+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
@@ -96,11 +76,6 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-v2box/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="zh"
                 href="http://localhost:1313/zh/docs/How-to-use/Download-and-use-v2box/"
                 />
@@ -114,11 +89,6 @@
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-v2rayn/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="zh"
                 href="http://localhost:1313/zh/docs/How-to-use/Download-and-use-v2rayn/"
                 />
@@ -129,12 +99,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/docs/How-to-use/Download-and-use-v2rayNG/</loc>
-    <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Download-and-use-v2rayNG/"
-                />
+    <lastmod>2024-10-10T08:48:43+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
@@ -147,12 +112,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/docs/How-to-use/Get-free-VPN-node/</loc>
-    <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Get-free-VPN-node/"
-                />
+    <lastmod>2024-10-13T11:07:24+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
@@ -166,11 +126,6 @@
   </url><url>
     <loc>http://localhost:1313/docs/How-to-use/Use-a-stable-VPN-node/</loc>
     <lastmod>2024-10-10T08:34:01+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="http://localhost:1313/ru/docs/How-to-use/Use-a-stable-VPN-node/"
-                />
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
@@ -200,7 +155,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/docs/</loc>
-    <lastmod>2024-10-10T08:34:01+08:00</lastmod>
+    <lastmod>2024-10-13T13:47:36+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -218,7 +173,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2024-10-10T08:34:01+08:00</lastmod>
+    <lastmod>2024-10-10T08:48:43+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
