@@ -29,4 +29,4 @@
 - v2rayng has been set up and you can access the Internet freely
 - You can try to visit [chatgpt](https://chatgpt.com/), [youtube](https://www.youtube.com/)
 - If you can't connect to the Internet, it's usually a free VPN node problem
-- In order to get a better network experience, [please spend 10USDT to buy a VPN node](https://getfreevpn.info/)
+- [$5 per year VPN node](https://bnb.lat/buy/1)

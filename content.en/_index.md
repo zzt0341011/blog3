@@ -3,11 +3,11 @@ title: How to get a free vpn
 type: docs
 ---
 
-In many countries around the world, people are unable to freely access the internet. For example, Russia, India, and Iran. Therefore, I provide free VPN nodes that are completely free to use as VPNs. They are faster and more secure than traditional VPNs, protect your privacy, avoid identity verification, and allow you to bypass online tracking and censorship.
+In many countries around the world, people are unable to freely access the internet. For example, Russia, India, and Iran. Therefore, I provide [free VPN nodes](https://getfreevpn.info/docs/How-to-use/Get-free-VPN-node/) that are completely free to use as VPNs. They are faster and more secure than traditional VPNs, protect your privacy, avoid identity verification, and allow you to bypass online tracking and censorship.
 
-Although free VPNs don't cost money, they come with many limitations and risks, such as stealing user information, using hacking techniques, selling user bandwidth, or being unable to access specific websites or apps like YouTube, Facebook, Netflix, Amazon, etc. Of course, this isn't always the case—some free VPNs are quite popular and trusted, such as Proton VPN, TunnelBear VPN, Hide.me, and NordVPN.
+Although free VPNs don't cost money, they come with many limitations and risks, such as stealing user information, using hacking techniques, selling user bandwidth, or being unable to access specific websites or apps like [YouTube](https://www.youtube.com/), Facebook, Netflix, Amazon, etc. Of course, this isn't always the case—some free VPNs are quite popular and trusted, such as [Proton VPN](https://protonvpn.com/), TunnelBear VPN, Hide.me, and [NordVPN](https://nordvpn.com/).
 
-Additionally, there are client software programs that allow you to import free VPN nodes or paid nodes to function as VPNs, enabling access to the external internet. There are many such apps, including v2rayNG, v2box, Shadowrocket, Stash, and Hiddify.
+Additionally, there are client software programs that allow you to import free VPN nodes or [paid nodes to function as VPNs](https://bnb.lat/buy/1), enabling access to the external internet. There are many such apps, including [v2rayNG](https://github.com/2dust/v2rayNG), [v2box](https://v2box.pro/), [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349), and [Hiddify](https://hiddify.me/).
 
 Below are some recommended free VPN clients.
 
@@ -24,17 +24,19 @@ Below are some recommended free VPN clients.
 
 ## Import VPN node
 
-- [Click here for our free vpn node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
-- After getting the VPN nodes, how to import them into the VPN software
+- [Click here for our free vpn node](https://getfreevpn.info/docs/How-to-use/Get-free-VPN-node/)
+- [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)
+- [Download and use v2rayNG on Android phones](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayNG/)
+- [Download and use stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)
+- [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
+- [Download and use hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)
+- [Download and use shdowrocket](https://getfreevpn.info/docs/How-to-use/Download-and-use-shadowrocket/)
 
 
 
 
 ## Use more stable and faster vpn nodes
-- The VPN nodes we provide come from the Internet
-- Although some VPN network nodes are very fast
-- However, we cannot guarantee the security and stability of these VPN nodes.
-- Therefore, if you want to get better service
-- [Please click here to contact us](https://getfreevpn.info/docs/how-to-use/use-a-stable-vpn-node/)
+
+- [$5 per year VPN node](https://getfreevpn.info/docs/how-to-use/use-a-stable-vpn-node/)
 
 

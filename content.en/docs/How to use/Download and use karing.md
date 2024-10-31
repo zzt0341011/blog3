@@ -39,4 +39,4 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 
 ![hiddify0003](https://getfreevpn.info/img/karing导入5.jpg)
 
-- [buy karing vpn node](https://bnb.lat/buy/1)
+- [$5 per year VPN node](https://bnb.lat/buy/1)

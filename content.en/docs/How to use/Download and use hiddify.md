@@ -26,3 +26,5 @@
 
 
 ![hiddify0002](https://getfreevpn.info/img/hiddify0002.png)
+
+- [$5 per year VPN node](https://bnb.lat/buy/1)

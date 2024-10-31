@@ -25,3 +25,5 @@
 - Click the button in the upper right corner to use the **VPN node**
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import3.png)
+
+- [$5 per year VPN node](https://bnb.lat/buy/1)
