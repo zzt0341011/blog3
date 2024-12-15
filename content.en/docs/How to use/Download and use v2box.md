@@ -33,3 +33,10 @@
 ![v2box0003](https://getfreevpn.info/img/v2box0004.jpg)
 
 - [$5 per year VPN node](https://bnb.lat/buy/1)
+- [Get a free vpn](https://getfreevpn.info/)
+- [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
+- [Download and use stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)
+- [Download and use v2rayNG](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayNG/)
+- [Download and use v2rayn](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayn/)
+- [Download and use shadowrocket](https://getfreevpn.info/docs/How-to-use/Download-and-use-shadowrocket/)
+- [Download and use hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)

@@ -40,3 +40,11 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 ![hiddify0003](https://getfreevpn.info/img/karing导入5.jpg)
 
 - [$5 per year VPN node](https://bnb.lat/buy/1)
+
+- [Get a free vpn](https://getfreevpn.info/)
+- [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)
+- [Download and use stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)
+- [Download and use v2rayNG](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayNG/)
+- [Download and use v2rayn](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayn/)
+- [Download and use shadowrocket](https://getfreevpn.info/docs/How-to-use/Download-and-use-shadowrocket/)
+- [Download and use hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)

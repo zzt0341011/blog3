@@ -30,3 +30,10 @@
 - You can try to visit [chatgpt](https://chatgpt.com/), [youtube](https://www.youtube.com/)
 - If you can't connect to the Internet, it's usually a free VPN node problem
 - [$5 per year VPN node](https://bnb.lat/buy/1)
+- [Get a free vpn](https://getfreevpn.info/)
+- [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
+- [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)
+- [Download and use stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)
+- [Download and use v2rayn](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayn/)
+- [Download and use shadowrocket](https://getfreevpn.info/docs/How-to-use/Download-and-use-shadowrocket/)
+- [Download and use hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)

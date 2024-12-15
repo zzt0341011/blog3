@@ -37,3 +37,11 @@ Stash is a VPN software. It has IOS and [MAC versions](https://apps.apple.com/us
 - Although stash is powerful, if you still can't use it proficiently, you can try using [v2box](https://v2box.pro/), which is free and simple. Although it has a single function, it is completely sufficient!
 
 - [$5 per year VPN node](https://bnb.lat/buy/1)
+
+- [Get a free vpn](https://getfreevpn.info/)
+- [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
+- [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)
+- [Download and use v2rayNG](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayNG/)
+- [Download and use v2rayn](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayn/)
+- [Download and use shadowrocket](https://getfreevpn.info/docs/How-to-use/Download-and-use-shadowrocket/)
+- [Download and use hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)
