@@ -8,14 +8,25 @@
 - Если вы не можете скачать с GitHub, пожалуйста, загрузите с моего сетевого диска.
 
 - [Скачать с GitHub](https://github.com/2dust/v2rayN/releases/download/6.55/v2rayN-With-Core.zip)
-- [Скачать через сетевой диск 1](https://u.pcloud.link/publink/show?code=XZlMyU0ZK60mH9Q7sipSI2LLqznOXy2r6JVy)
-- [Скачать через сетевой диск 2](https://drive.filen.io/d/872f63dc-5e63-431a-8566-a703e42c7964#64ls8yAVY5r6825gPG109XsUOXzto3RY)
+- [Скачать через сетевой диск 1](https://pan1.mene.lol/s/8WEiK)
+
 
 ## Импортируйте узел v2rayN и используйте его.
 - Дважды щелкните мышью и скопируйте следующий код
 
 ```
-vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=chrome&pbk=PhY2XSQxo1fH4JfP48HFn9Guc-cVB6hEuUoi8xhUyV8&sid=b4126fbe&spx=%2F&type=tcp&headerType=none#10g-buy-https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.0.155:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fedfp#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.2.165:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray%5C_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&sni=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.0.155:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2FJoin-ELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&sni=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&sni=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
 
 ```
 
@@ -32,7 +43,7 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 ![v2rayn-en-003.png](https://getfreevpn.info/img/v2rayn-en-003.png)
 
 - Хорошо, теперь вы можете использовать мой прокси IP-адрес для доступа в интернет. Попробуйте!
-- [Нажмите здесь, чтобы получить больше бесплатных узлов v2rayN](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- [Нажмите здесь, чтобы получить больше бесплатных узлов v2rayN](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D0%B5-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-VPN-%D1%83%D0%B7%D0%B5%D0%BB/)
 - В то же время мы также предлагаем более стабильные, быстрые и безопасные узлы за [10 долларов США.](https://bnb.lat/buy/1)
 
 - [Скачайте и используйте v2box](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-v2box/)

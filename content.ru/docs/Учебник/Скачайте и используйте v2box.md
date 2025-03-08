@@ -5,8 +5,8 @@
 ## v2box скачать
 
 - [Скачать из Google Play](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
-- [Скачать с сетевого диска 1](https://u.pcloud.link/publink/show?code=XZ0eyU0ZpClqXnbn4dbiAtPfTXGBzutVobRV)
-- [Скачать с сетевого диска 2](https://drive.filen.io/d/11268b14-6b24-43c5-a6b5-bd8a1c2f0c65#pwquEqkwKt1ZEX2LAwmefdy4qPK84YoU)
+- [Скачать с сетевого диска 1](https://pan1.mene.lol/s/vZIG)
+
 
 ## Импортировать VPN-узел в v2box
 
@@ -15,7 +15,7 @@
 ![b2box0003](https://getfreevpn.info/img/v2box0001.jpg)
 
 - Нажмите на QR-код в верхнем левом углу и отсканируйте его, чтобы импортировать узел
-- Второй способ — нажать на знак плюса в верхнем правом углу, а затем [скопировать узел для импорта](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- Второй способ — нажать на знак плюса в верхнем правом углу, а затем [скопировать узел для импорта](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D0%B5-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-VPN-%D1%83%D0%B7%D0%B5%D0%BB/)
 
 ![v2box0003](https://getfreevpn.info/img/v2box0002.jpg)
 
@@ -32,7 +32,7 @@
 
 ![v2box0003](https://getfreevpn.info/img/v2box0004.jpg)
 
-- [Купить узел v2box за 10 USDT](https://bnb.lat/buy/1)
+- [Купить узел v2box за 5 USDT](https://bnb.lat/buy/1)
 
 - [Скачайте и используйте Hiddify](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Hiddify/)
 - [Скачайте и используйте Shadowrocket](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Shadowrocket/)

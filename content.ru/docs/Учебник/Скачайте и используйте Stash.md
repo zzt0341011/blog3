@@ -12,7 +12,7 @@ Stash — это программное обеспечение VPN, доступ
 
 ## Импорт узла в Stash
 
-- О[ткройте программу и нажмите на настройки в правом нижнем углу](https://bnb.lat/buy/2)
+- Если вы не знаете, как скачать, отправьте мне сообщение: leeulen60@gmail.com
 
 ![stash001](https://getfreevpn.info/img/stash001.png)
 
@@ -21,7 +21,7 @@ Stash — это программное обеспечение VPN, доступ
 ![stash002](https://getfreevpn.info/img/stash002.png)
 
 - Нажмите, чтобы создать ссылку через поставщика услуг
-- [Нажмите здесь, чтобы скопировать бесплатный узел VPN](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- [Нажмите здесь, чтобы скопировать бесплатный узел VPN](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D0%B5-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-VPN-%D1%83%D0%B7%D0%B5%D0%BB/)
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import1.png)
 - Затем введите скопированную ссылку

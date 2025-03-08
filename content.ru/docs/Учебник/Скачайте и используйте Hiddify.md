@@ -9,8 +9,8 @@
 
 - [Скачать с GitHub](https://github.com/hiddify/hiddify-next/releases/download/v2.0.5/Hiddify-Android-universal.apk)
 - [Скачать из Google Play](https://play.google.com/store/apps/details?id=app.hiddify.com&hl=en_US)
-- [Ссылка для скачивания с сетевого диска 1](https://u.pcloud.link/publink/show?code=XZ8TyU0ZV7Azr9tYqizgDlFi8lGdB0q9Vtik)
-- [Ссылка для скачивания с сетевого диска 2](https://drive.filen.io/d/91be60c6-eff5-4881-a006-6be823033649#JOggYfJVnRYO9sKhfdH3SeOGjOvMp1cP)
+- [Ссылка для скачивания с сетевого диска 1](https://pan1.mene.lol/s/M3of6)
+
 
 ## Импорт узла в Hiddify и его использование
 
@@ -18,7 +18,7 @@
 
 ![hiddify0001](https://getfreevpn.info/img/hiddify0001.png)
 
-- [Нажмите здесь, чтобы скопировать узел VPN](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- [Нажмите здесь, чтобы скопировать узел VPN](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D0%B5-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-VPN-%D1%83%D0%B7%D0%B5%D0%BB/)
 
 ![hiddify0003](https://getfreevpn.info/img/hiddify0003.png)
 

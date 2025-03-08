@@ -6,14 +6,14 @@
 
 - Программное обеспечение для мобильных телефонов Apple обычно загружается из Apple App Store
 - Если вы не можете скачать Shadowrocket на своем iPhone
-- [Чтобы решить эту проблему, вы можете попробовать заплатить мне 10,00 USDT](https://getfreevpn.info/docs/how-to-use/use-a-stable-vpn-node/)
+- Если вы не знаете, как скачать, отправьте мне сообщение: leeulen60@gmail.com
 
 
 - [Скачать из App Store](https://apps.apple.com/us/app/shadowrocket/id932747118)
 
 ## Импорт узла в Shadowrocket и его использование
 
-- [Нажмите здесь, чтобы скопировать бесплатный узел VPN](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- [Нажмите здесь, чтобы скопировать бесплатный узел VPN](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D0%B5-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-VPN-%D1%83%D0%B7%D0%B5%D0%BB/)
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import1.png)
 
@@ -26,10 +26,10 @@
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import3.png)
 
+- [$5 per year VPN node](https://bnb.lat/buy/1)
 - [Скачайте и используйте v2box](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-v2box/)
 - [Скачайте и используйте Hiddify](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Hiddify/)
 - [Скачайте и используйте Stash](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Stash/)
 - [Скачайте и используйте v2rayNG](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-v2rayNG/)
 - [Скачайте и используйте v2rayN](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-v2rayN/)
 - [Скачайте и используйте Karing](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Karing/)
-- [$5 per year VPN node](https://bnb.lat/buy/1)
