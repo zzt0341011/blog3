@@ -1,13 +1,13 @@
 ## stash VPN介绍
 
-Stash是一款VPN软件，提供IOS和[MAC版本](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)。它可以更改您访问互联网时使用的IP地址。例如，如果您的国家不支持[ChatGPT](https://chatgpt.com/)，您可以使用这款软件。Stash类似于v2rayNG、[sing-box](https://sing-box.info)、clash for window、[clash.meta](https://github.com/MetaCubeX/ClashMetaForAndroid)、[hiddify](https://hiddify.me/)、[v2box](https://v2box.pro/)、[shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、karing、surge等，但它具有许多新功能。它可以隐藏您在互联网上的身份，速度比VPN更快。如果您需要一个更稳定和安全的网络环境，请使用付费网络节点。Stash支持几乎所有网络代理协议，如shadowrocket、vmess、vless、reality、Trojan、hysteria2等协议
+Stash是一款VPN软件，提供IOS和[MAC版本](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)。它可以更改您访问互联网时使用的IP地址。例如，如果您的国家不支持[ChatGPT](https://chatgpt.com/)，您可以使用这款软件。Stash类似于v2rayNG、[sing-box](https://sing-box.info/zh)、clash for window、[clash.meta](https://github.com/MetaCubeX/ClashMetaForAndroid)、[hiddify](https://hiddify.me/zh)、[v2box](https://v2box.pro/zh)、[shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、karing、surge等，但它具有许多新功能。它可以隐藏您在互联网上的身份，速度比VPN更快。如果您需要一个更稳定和安全的网络环境，请使用付费网络节点。Stash支持几乎所有网络代理协议，如shadowrocket、vmess、vless、reality、Trojan、hysteria2等协议
 
 ## stash vpn下载
 
 - MAC和IOS软件通常从苹果商店下载，下载费用为3.99美元
 - [从苹果应用商店下载](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)
-- 如果您想使用免费软件，请使用[v2box](https://v2box.pro)或[karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
-- 如果您需要购买苹果礼品卡，[请点击这里](https://bnb.lat/buy/2)
+- 如果您想使用免费软件，请使用[v2box](https://v2box.pro/zh)或[karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
+- 如果您需要购买苹果礼品卡，[请点击这里](https://bnb.lat/buy/3)
 
 ## stash vpn导入节点
 
@@ -20,7 +20,7 @@ Stash是一款VPN软件，提供IOS和[MAC版本](https://apps.apple.com/us/app/
 ![stash002](https://getfreevpn.info/img/stash002.png)
 
 - 点击通过服务提供商创建链接
-- [点击这里复制免费VPN节点](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- [点击这里复制免费VPN节点](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9vpn%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import1.png)
 - 然后，输入复制的链接
@@ -35,7 +35,6 @@ Stash是一款VPN软件，提供IOS和[MAC版本](https://apps.apple.com/us/app/
 
 - 虽然Stash功能强大，但如果您仍然无法熟练使用它，可以尝试使用免费的简单软件[v2box](https://v2box.pro/)。尽管它的功能单一，但完全足够了！
 - [无限流量vpn节点，年付5美金](https://bnb.lat/buy/3)
-- [1美金100G节点，无时间限制](https://bnb.lat/buy/1)
 - [下载并使用Karing VPN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8Karing-VPN%E8%BD%AF%E4%BB%B6/)
 - [下载并使用v2rayN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8v2rayN%E8%BD%AF%E4%BB%B6/)
 - [下载和使用v2box vpn](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%92%8C%E4%BD%BF%E7%94%A8v2box-vpn/)

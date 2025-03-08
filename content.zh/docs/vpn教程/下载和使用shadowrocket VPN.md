@@ -2,13 +2,13 @@
 
 
 
-[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)是一款开源**VPN软件**，可安装在苹果手机上。它可以更改您访问互联网时使用的IP地址。例如，如果您的国家不支持[ChatGPT](https://chatgpt.com/)，您可以使用这款软件。Shadowrocket类似于[sing-box](https://sing-box.info/)、clash for window、[clash.meta](https://github.com/MetaCubeX/ClashMetaForAndroid)、[hiddify](https://hiddify.me/)、[v2box](https://v2box.pro/)、[v2rayNG](https://github.com/2dust/v2rayNG)、[karing](https://apps.apple.com/us/app/karing/id6472431552)、[surge](https://apps.apple.com/us/app/surge-5/id1442620678)、[stash](https://apps.apple.com/us/app/stash-investing-made-easy/id1017148055)等，但它具有许多新功能。它可以隐藏您在互联网上的身份，速度比**VPN**更快。如果您需要一个更稳定和安全的网络环境，请使用付费网络节点。Shadowrocket支持许多协议，如shadowrockets、vmess、vless、reality、Trojan等协议。
+[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)是一款开源**VPN软件**，可安装在苹果手机上。它可以更改您访问互联网时使用的IP地址。例如，如果您的国家不支持[ChatGPT](https://chatgpt.com/)，您可以使用这款软件。Shadowrocket类似于[sing-box](https://sing-box.info/)、clash for window、[clash.meta](https://github.com/MetaCubeX/ClashMetaForAndroid)、[hiddify](https://hiddify.me/zh)、[v2box](https://v2box.pro/zh)、[v2rayNG](https://github.com/2dust/v2rayNG)、[karing](https://apps.apple.com/us/app/karing/id6472431552)、[surge](https://apps.apple.com/us/app/surge-5/id1442620678)、[stash](https://apps.apple.com/us/app/stash-investing-made-easy/id1017148055)等，但它具有许多新功能。它可以隐藏您在互联网上的身份，速度比**VPN**更快。如果您需要一个更稳定和安全的网络环境，请使用付费网络节点。Shadowrocket支持许多协议，如shadowrockets、vmess、vless、reality、Trojan等协议。
 
 ##  shadowrocket vpn下载
 
 - 苹果手机软件通常从苹果应用商店下载
 - 如果您无法在iPhone上下载Shadowrocket
-- [要解决这个问题，您可以首先尝试向我支付5.00 USDT](https://bnb.lat/buy/2)
+- 要解决这个问题，请发信给我，leeulen60@gmail.com
 - [从APPstore下载](https://apps.apple.com/us/app/shadowrocket/id932747118)
 
 ## Shadowrocket vpn导入节点并使用
@@ -27,7 +27,6 @@
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import3.png)
 
 - [无限流量vpn节点，年付5美金](https://bnb.lat/buy/3)
-- [1美金100G节点，无时间限制](https://bnb.lat/buy/1)
 - [下载并使用Karing VPN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8Karing-VPN%E8%BD%AF%E4%BB%B6/)
 - [下载并使用v2rayN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8v2rayN%E8%BD%AF%E4%BB%B6/)
 - [下载和使用v2box vpn](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%92%8C%E4%BD%BF%E7%94%A8v2box-vpn/)
