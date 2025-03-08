@@ -6,14 +6,14 @@
 
 - Apple mobile phone software, usually downloaded from the Apple App Store
 - If you can't download Shadowrocket on your iPhone
-- [To solve this problem first, you can try to pay me 10.00USDT](https://getfreevpn.info/docs/how-to-use/use-a-stable-vpn-node/)
+- Please send me a message: leeulen60@gmail.com
 
 
 - [Download from APPstore](https://apps.apple.com/us/app/shadowrocket/id932747118)
 
 ## shadowrocket import node and use
 
-- [Click here to copy the free vpn node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- [Click here to copy the free vpn node](https://getfreevpn.info/docs/How-to-use/Get-free-VPN-node/)
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import1.png)
 
@@ -26,7 +26,7 @@
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import3.png)
 
-- [$5 per year VPN node](https://bnb.lat/buy/1)
+- [$5 per year VPN node](https://bnb.lat/buy/3)
 - [Get a free vpn](https://getfreevpn.info/)
 - [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
 - [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)

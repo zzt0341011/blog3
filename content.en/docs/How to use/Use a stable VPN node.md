@@ -5,7 +5,7 @@ If you have higher requirements for the network, you don’t want to use a free 
 - [$5 per year VPN node](https://bnb.lat/buy/1)
 - If you think my free vpn node is good：
 - This is my usdt payment address, used on the trc20 network
-- TEfFAxdLjgBQa3c4gKKkXciZCrQbgNwA6S
+- TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
 - My payment QR code：
 
 ![usdt-pay](https://getfreevpn.info/img/usdt-pay.jpg)

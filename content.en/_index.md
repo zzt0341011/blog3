@@ -14,26 +14,40 @@ Below are some recommended free VPN clients.
 
 ## Download VPN Client
 
-- Android：   [v2rayNG](https://getfreevpn.info/docs/how-to-use/download-and-use-v2rayng/)         [hiddify](https://getfreevpn.info/docs/how-to-use/download-and-use-hiddify/)    [karing](https://getfreevpn.info/docs/how-to-use/download-and-use-karing/)
+- Android：   [v2rayNG](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayNG/)         [hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)    [karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
 
-- Windows：  [v2rayn](https://getfreevpn.info/docs/how-to-use/download-and-use-v2rayn/)        [hiddify](https://getfreevpn.info/docs/how-to-use/download-and-use-hiddify/)     [karing](https://getfreevpn.info/docs/how-to-use/download-and-use-karing/)
+- Windows：  [v2rayn](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayn/)        [hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)     [karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
 
-- MAC：        [stash](https://getfreevpn.info/docs/how-to-use/download-and-use-stash/)           [v2box](https://getfreevpn.info/docs/how-to-use/download-and-use-v2box/)        [karing](https://getfreevpn.info/docs/how-to-use/download-and-use-karing/)
+- MAC：        [stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)           [v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)        [karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
 
-- ios：    [shadowrocket](https://getfreevpn.info/docs/how-to-use/download-and-use-shadowrocket/)     [stash](https://getfreevpn.info/docs/how-to-use/download-and-use-stash/)        [v2box](https://getfreevpn.info/docs/how-to-use/download-and-use-v2box/)   [hiddify](https://getfreevpn.info/docs/how-to-use/download-and-use-hiddify/)
+- ios：    [shadowrocket](https://getfreevpn.info/docs/How-to-use/Download-and-use-shadowrocket/)     [stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)        [v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)   [hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)
 
 ## Import VPN node
 
 - [Click here for our free vpn node](https://getfreevpn.info/docs/How-to-use/Get-free-VPN-node/)
-- [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)
-- [Download and use v2rayNG on Android phones](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayNG/)
-- [Download and use stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)
-- [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
-- [Download and use hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)
-- [Download and use shdowrocket](https://getfreevpn.info/docs/How-to-use/Download-and-use-shadowrocket/)
 
+```
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.0.155:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fedfp#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.2.165:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray%5C_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+```
 
+- Install the software, then open the software, click on servers
 
+![v2rayn-en-001.png](https://getfreevpn.info/img/v2rayn-en-001.png)
+
+- Right-click on the node with the mouse, then left-click on "Set as active server"
+
+![v2rayn-en-002.png](https://getfreevpn.info/img/v2rayn-en-002.png)
+
+- At the bottom of the v2rayN software, find the system proxy option, then click on "Automatically configure system proxy"
+
+![v2rayn-en-003.png](https://getfreevpn.info/img/v2rayn-en-003.png)
+
+Now you can try to connect to the network! If you can't connect, please buy a more stable node! Only $5 a year
 
 ## Use more stable and faster vpn nodes
 

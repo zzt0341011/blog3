@@ -8,8 +8,7 @@
 
 - [Download from github](https://github.com/hiddify/hiddify-next/releases/download/v2.0.5/Hiddify-Android-universal.apk)
 - [Download from Google Play](https://play.google.com/store/apps/details?id=app.hiddify.com&hl=en_US)
-- [Network disk download 1](https://u.pcloud.link/publink/show?code=XZ8TyU0ZV7Azr9tYqizgDlFi8lGdB0q9Vtik)
-- [Network disk download 2](https://drive.filen.io/d/91be60c6-eff5-4881-a006-6be823033649#JOggYfJVnRYO9sKhfdH3SeOGjOvMp1cP)
+- [Network disk download 1](https://pan1.mene.lol/s/M3of6)
 
 ## Hiddify import node and use
 
@@ -17,7 +16,7 @@
 
 ![hiddify0001](https://getfreevpn.info/img/hiddify0001.png)
 
-- [Click here to copy the VPN node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- [Click here to copy the VPN node](https://getfreevpn.info/docs/How-to-use/Get-free-VPN-node/)
 
 ![hiddify0003](https://getfreevpn.info/img/hiddify0003.png)
 
@@ -27,7 +26,7 @@
 
 ![hiddify0002](https://getfreevpn.info/img/hiddify0002.png)
 
-- [$5 per year VPN node](https://bnb.lat/buy/1)
+- [$5 per year VPN node](https://bnb.lat/buy/3)
 - [Get a free vpn](https://getfreevpn.info/)
 - [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
 - [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)

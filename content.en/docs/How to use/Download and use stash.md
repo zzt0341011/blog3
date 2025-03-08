@@ -1,6 +1,6 @@
 ## Introduction to stash
 
-Stash is a VPN software. It has IOS and [MAC versions](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349). It can change the IP address you use to access the Internet. For example, if your country does not support [chatgpt](https://chatgpt.com/), you can use this software. Stash is similar to v2rayNG, sing-box, clash for window, [clash.meta](https://github.com/MetaCubeX/ClashMetaForAndroid), hiddify, [v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690), shadowrocket, karing, surge, etc., but it has many new features. It can hide your identity on the Internet. It is faster than VPN. If you need a more stable and secure network environment, please use a paid network node. Stash supports almost all network proxy protocols, such as shadowrockets, vmess, vless, reality, Trojan, [hysteria2](https://v2.hysteria.network/) and other protocols.
+Stash is a VPN software. It has IOS and [MAC versions](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349). It can change the IP address you use to access the Internet. For example, if your country does not support [chatgpt](https://chatgpt.com/), you can use this software. Stash is similar to v2rayNG, [sing-box](https://sing-box.info/zh), clash for window, [clash.meta](https://github.com/MetaCubeX/ClashMetaForAndroid), hiddify, [v2box](https://v2box.pro/zh), shadowrocket, karing, surge, etc., but it has many new features. It can hide your identity on the Internet. It is faster than VPN. If you need a more stable and secure network environment, please use a paid network node. Stash supports almost all network proxy protocols, such as shadowrockets, vmess, vless, reality, Trojan, [hysteria2](https://v2.hysteria.network/) and other protocols.
 
 ## stash download
 
@@ -21,7 +21,7 @@ Stash is a VPN software. It has IOS and [MAC versions](https://apps.apple.com/us
 ![stash002](https://getfreevpn.info/img/stash002.png)
 
 - Click to create a link through the service provider
-- [Click here to copy the free vpn node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- [Click here to copy the free vpn node](https://getfreevpn.info/docs/How-to-use/Get-free-VPN-node/)
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import1.png)
 - Then, enter the copied link.

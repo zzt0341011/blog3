@@ -8,12 +8,12 @@
 
 - [GitHub official download](https://github.com/2dust/v2rayNG/releases/download/1.9.6/v2rayNG_1.9.6_universal.apk)
 - [Download from Google Play](https://play.google.com/store/apps/details?id=com.v2ray.ang)
-- [Network disk download 1](https://u.pcloud.link/publink/show?code=XZplT30ZlEkvwbNPqr0sYHK4fSXqXFDn2cn7)
-- [Network disk download 2](https://drive.filen.io/d/bc996fc9-f99c-4048-a8fd-4ecf40c68d76#BjbpjRZ3hqO96nijRqLGdgGybwFd1vRE)
+- [Network disk download 1](https://pan1.mene.lol/s/nP7uk)
+
 
 ## v2rayNG import node and use
 
-- [Click here to copy the free vpn node](https://getfreevpn.info/docs/how-to-use/get-free-vpn-node/)
+- [Click here to copy the free vpn node](https://getfreevpn.info/docs/How-to-use/Get-free-VPN-node/)
 
 ![hiddify0003](https://getfreevpn.info/img/hiddify0003.png)
 
