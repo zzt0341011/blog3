@@ -6,7 +6,5 @@
 - Нажмите здесь, чтобы получить стабильный и высокоскоростной узел всего за [10 USDT](https://bnb.lat/buy/1)
 - Если вы думаете, что мой бесплатный узел VPN хороший:
 - Это мой адрес платежа USDT, используемый в сети TRC20
-- TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
-- Мой QR-код для платежа:
-
-![usdt-pay](https://getfreevpn.info/img/usdt-pay.jpg)
+- TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
+![扫码付款](https://pay.v2box.pro/static/img/pay_usdt.png)

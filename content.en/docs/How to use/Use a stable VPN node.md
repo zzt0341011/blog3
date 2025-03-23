@@ -2,13 +2,11 @@
 
 If you have higher requirements for the network, you don’t want to use a free VPN, you want to use a faster and more stable **VPN** network node, please contact me!
 - My email address：leeulen60@gmail.com
-- [$5 per year VPN node](https://bnb.lat/buy/1)
+- [$5 per year VPN node](https://pay.v2box.pro)
 - If you think my free vpn node is good：
 - This is my usdt payment address, used on the trc20 network
-- TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
-- My payment QR code：
-
-![usdt-pay](https://getfreevpn.info/img/usdt-pay.jpg)
+- TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
+![扫码付款](https://pay.v2box.pro/static/img/pay_usdt.png)
 
 - [Get a free vpn](https://getfreevpn.info/)
 - [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
