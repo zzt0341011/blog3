@@ -26,7 +26,7 @@
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import3.png)
 
-- [无限流量vpn节点，年付5美金](https://bnb.lat/buy/3)
+- [无限流量vpn节点，年付5美金](https://pay.v2box.pro)
 - [下载并使用Karing VPN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8Karing-VPN%E8%BD%AF%E4%BB%B6/)
 - [下载并使用v2rayN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8v2rayN%E8%BD%AF%E4%BB%B6/)
 - [下载和使用v2box vpn](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%92%8C%E4%BD%BF%E7%94%A8v2box-vpn/)

@@ -1,6 +1,6 @@
 ## v2box Introduction
 
-[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) is an open source vpn software, it supports Android and Apple phones, it can change your ip address to access the internet, for example, if your country does not support [chatgpt](https://chatgpt.com/), you can use this software, v2box is similar to sing-box, clash for window, clash.meta, hiddify,, v2rayNG, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), karing, surge, stash, etc., but it has many new features, it can hide your identity on the network, it is faster than VPN, if you need a more stable and secure network environment, [please use a paid network node](https://bnb.lat/buy/1). v2box supports many protocols, such as shadowrockets, vmess, vless, reality, Trojan and other protocols.
+[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) is an open source vpn software, it supports Android and Apple phones, it can change your ip address to access the internet, for example, if your country does not support [chatgpt](https://chatgpt.com/), you can use this software, v2box is similar to sing-box, clash for window, clash.meta, hiddify,, v2rayNG, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), karing, surge, stash, etc., but it has many new features, it can hide your identity on the network, it is faster than VPN, if you need a more stable and secure network environment, [please use a paid network node](https://pay.v2box.pro). v2box supports many protocols, such as shadowrockets, vmess, vless, reality, Trojan and other protocols.
 
 ## v2box download
 
@@ -32,7 +32,7 @@
 
 ![v2box0003](https://getfreevpn.info/img/v2box0004.jpg)
 
-- [$5 per year VPN node](https://bnb.lat/buy/1)
+- [$5 per year VPN node](https://pay.v2box.pro)
 - [Get a free vpn](https://getfreevpn.info/)
 - [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
 - [Download and use stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)

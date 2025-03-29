@@ -26,7 +26,7 @@
 
 ![hiddify0003](https://getfreevpn.info/img/shadowrocket-import3.png)
 
-- [$5 per year VPN node](https://bnb.lat/buy/3)
+- [$5 per year VPN node](https://pay.v2box.pro)
 - [Get a free vpn](https://getfreevpn.info/)
 - [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
 - [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)

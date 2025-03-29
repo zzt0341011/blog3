@@ -34,7 +34,7 @@ Stash — это программное обеспечение VPN, доступ
 
 ![stash004](https://getfreevpn.info/img/stash004.png)
 
-- Хотя Stash мощный, если вы все еще не можете им пользоваться, вы можете попробовать [v2box](https://v2box.pro/), который бесплатный и простой в использовании. Хотя у него одинокая функция, этого вполне достаточно!
+- Хотя Stash мощный, если вы все еще не можете им пользоваться, вы можете попробовать [v2box](https://v2box.pro/ru), который бесплатный и простой в использовании. Хотя у него одинокая функция, этого вполне достаточно!
 
 - [Скачайте и используйте v2box](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-v2box/)
 - [Скачайте и используйте Hiddify](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Hiddify/)
@@ -42,5 +42,5 @@ Stash — это программное обеспечение VPN, доступ
 - [Скачайте и используйте v2rayNG](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-v2rayNG/)
 - [Скачайте и используйте v2rayN](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-v2rayN/)
 - [Скачайте и используйте Karing](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Karing/)
-- [$5 per year VPN node](https://bnb.lat/buy/1)
+- [$5 per year VPN node](https://pay.v2box.pro)
 

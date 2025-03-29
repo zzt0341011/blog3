@@ -19,7 +19,7 @@ Currently, Karing is very popular and supports almost all network proxy protocol
 
 - Click the add profile link
 - give examples,Please try to copy
-- [$5 per year VPN node](https://bnb.lat/buy/3)
+- [$5 per year VPN node](https://pay.v2box.pro)
 
 ```
 vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
@@ -146,7 +146,7 @@ ss://YWVzLTI1Ni1nY206V05XNU1aSlg1N1pKVU5RVQ==@8tv68qhq.slashdevslashnetslashtun.
 
 ![hiddify0003](https://getfreevpn.info/img/karing导入5.jpg)
 
-- [$5 per year VPN node](https://bnb.lat/buy/1)
+- [$5 per year VPN node](https://pay.v2box.pro)
 
 - [Get a free vpn](https://getfreevpn.info/)
 - [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)

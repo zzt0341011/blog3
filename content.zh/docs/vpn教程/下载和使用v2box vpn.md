@@ -1,7 +1,7 @@
 ## v2box vpn 介绍
 
 
-[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) 是一款开源的VPN软件，支持安卓和苹果手机，能够更改你的IP地址以访问互联网。例如，如果你的国家不支持使用[ChatGPT](https://chatgpt.com/)，你可以使用该软件。[v2box](https://v2box.pro/zh) 类似于 [sing-box](https://sing-box.info/zh)、Clash for Windows、[Clash.Meta](https://github.com/MetaCubeX/ClashMetaForAndroid)、[Hiddify](https://hiddify.me/zh)、[v2rayNG](https://github.com/2dust/v2rayNG)、[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[Karing](https://github.com/KaringX/karing)、Surge、[Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)等，但它具备许多新功能，可以隐藏你的网络身份，速度比传统VPN更快。如果你需要一个更稳定和安全的网络环境，建议[使用付费的网络节点](https://bnb.lat/buy/3)。v2box 支持多种协议，如 Shadowrockets、VMess、VLESS、Reality、Trojan 等。
+[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) 是一款开源的VPN软件，支持安卓和苹果手机，能够更改你的IP地址以访问互联网。例如，如果你的国家不支持使用[ChatGPT](https://chatgpt.com/)，你可以使用该软件。[v2box](https://v2box.pro/zh) 类似于 [sing-box](https://sing-box.info/zh)、Clash for Windows、[Clash.Meta](https://github.com/MetaCubeX/ClashMetaForAndroid)、[Hiddify](https://hiddify.me/zh)、[v2rayNG](https://github.com/2dust/v2rayNG)、[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[Karing](https://github.com/KaringX/karing)、Surge、[Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)等，但它具备许多新功能，可以隐藏你的网络身份，速度比传统VPN更快。如果你需要一个更稳定和安全的网络环境，建议[使用付费的网络节点](https://pay.v2box.pro)。v2box 支持多种协议，如 Shadowrockets、VMess、VLESS、Reality、Trojan 等。
 
 ## v2box下载
 
@@ -33,7 +33,7 @@
 
 ![v2box0003](https://getfreevpn.info/img/v2box0004.jpg)
 
-- [一年10美金，无限流量，10个vpn节点](https://bnb.lat/buy/3)
+- [一年5USDT，无限流量，8个vpn节点](https://pay.v2box.pro)
 - [下载并使用Karing VPN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8Karing-VPN%E8%BD%AF%E4%BB%B6/)
 - [下载并使用v2rayN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8v2rayN%E8%BD%AF%E4%BB%B6/)
 - [下载和使用v2rayNG VPN](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%92%8C%E4%BD%BF%E7%94%A8v2rayNG-VPN/)

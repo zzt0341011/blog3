@@ -1,6 +1,6 @@
 ## Введение в v2box
 
-[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) — это программное обеспечение с открытым исходным кодом для VPN, поддерживающее телефоны на Android и Apple. Оно может изменить ваш IP-адрес для доступа в Интернет. Например, если ваша страна не поддерживает [ChatGPT](https://chatgpt.com/), вы можете использовать это программное обеспечение. v2box аналогично [Sing-Box](https://sing-box.info/), Clash for Windows, Clash.Meta, [Hiddify](https://hiddify.com/), v2rayNG, [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), Karing, Surge, Stash и другим, но у него много новых функций. Оно может скрыть вашу личность в сети и работает быстрее, чем традиционные VPN. Если вам нужна более стабильная и безопасная сеть, [пожалуйста, используйте платные сетевые узлы](https://bnb.lat/buy/1). v2box поддерживает множество протоколов, таких как Shadowrockets, Vmess, Vless, Reality, Trojan и другие.
+[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) — это программное обеспечение с открытым исходным кодом для VPN, поддерживающее телефоны на Android и Apple. Оно может изменить ваш IP-адрес для доступа в Интернет. Например, если ваша страна не поддерживает [ChatGPT](https://chatgpt.com/), вы можете использовать это программное обеспечение. v2box аналогично [Sing-Box](https://sing-box.info/), Clash for Windows, Clash.Meta, [Hiddify](https://hiddify.com/), v2rayNG, [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), Karing, Surge, Stash и другим, но у него много новых функций. Оно может скрыть вашу личность в сети и работает быстрее, чем традиционные VPN. Если вам нужна более стабильная и безопасная сеть, [пожалуйста, используйте платные сетевые узлы](https://pay.v2box.pro). v2box поддерживает множество протоколов, таких как Shadowrockets, Vmess, Vless, Reality, Trojan и другие.
 
 ## v2box скачать
 
@@ -32,7 +32,7 @@
 
 ![v2box0003](https://getfreevpn.info/img/v2box0004.jpg)
 
-- [Купить узел v2box за 5 USDT](https://bnb.lat/buy/1)
+- [Купить узел v2box за 5 USDT](https://pay.v2box.pro)
 
 - [Скачайте и используйте Hiddify](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Hiddify/)
 - [Скачайте и используйте Shadowrocket](https://getfreevpn.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D0%B9%D1%82%D0%B5-%D0%B8-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Shadowrocket/)

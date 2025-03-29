@@ -137,7 +137,7 @@ ss://YWVzLTI1Ni1nY206V05XNU1aSlg1N1pKVU5RVQ==@8tv68qhq.slashdevslashnetslashtun.
 
 - Alright, now you can use my proxy IP address to access the internet. Go ahead and give it a try!
 - [Click here to get more free v2rayN nodes](https://getfreevpn.info/docs/How-to-use/Get-free-VPN-node/)
-- [$5 per year VPN node](https://bnb.lat/buy/3)
+- [$5 per year VPN node](https://pay.v2box.pro)
 - [Get a free vpn](https://getfreevpn.info/)
 - [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
 - [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)

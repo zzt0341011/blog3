@@ -2,7 +2,7 @@
 
 如果您对网络有更高的要求，不想使用免费VPN，而是想使用速度更快、更稳定的VPN节点，请联系我们！
 - 我的邮箱地址：leeulen60@gmail.com
-- [点击此处，支付5 美金 稳定节点 自动发货](https://bnb.lat/buy/3)
+- [点击此处，支付5 美金 稳定节点 自动发货](https://pay.v2box.pro)
 - 如果您觉得我的免费VPN节点不错：
 - 这是我的USDT付款地址，适用于TRC20网络
 - TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z

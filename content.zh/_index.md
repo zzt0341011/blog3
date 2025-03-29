@@ -8,7 +8,7 @@ type: docs
 
 虽然免费的 VPN 不需要花费金钱，但它们也有许多限制和风险，例如窃取用户信息、使用黑客技术、出售用户带宽，或者无法访问特定网站或应用程序，如 [YouTube](https://www.youtube.com/)、Facebook、Netflix、Amazon 等。当然，这并不总是如此——一些免费的 VPN 非常受欢迎且可信，比如 [Proton VPN](https://protonvpn.com/)、TunnelBear VPN、Hide.me 和 [NordVPN](https://protonvpn.com/)。
 
-此外，还有一些客户端软件程序，允许您导入免费的 VPN 节点或付费节点以充当 VPN，从而实现访问外部互联网。有很多这样的应用，包括 v2rayNG、[v2box](https://v2box.pro/)、Shadowrocket、Stash 和 [Hiddify](https://hiddify.me/zh/)。
+此外，还有一些客户端软件程序，允许您导入免费的 VPN 节点或付费节点以充当 VPN，从而实现访问外部互联网。有很多这样的应用，包括 v2rayNG、[v2box](https://v2box.pro/)、Shadowrocket、[sing-box](https://sing-box.info/zh)、Stash 和 [Hiddify](https://hiddify.me/zh/)。
 
 以下是一些推荐的免费 **VPN 客户端**。
 
@@ -27,7 +27,7 @@ type: docs
 
 - [点击这里获取vpn节点](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9vpn%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
 - 在获取 VPN 节点后，如何将它们导入到 VPN 软件中？
-- [年付5美金 获取7国节点](https://bnb.lat/buy/3)
+- 每个软件的操作都不一样
 
 
 
@@ -36,6 +36,6 @@ type: docs
 - 我们提供的免费VPN 节点来自互联网
 - 虽然一些 VPN 网络节点非常快
 - 但是，我们无法保证这些 VPN 节点的安全性和稳定性
-- [点击这里购买更加稳定的vpn节点](https://bnb.lat/buy/3)
+- [点击这里购买更加稳定的vpn节点](https://pay.v2box.pro)
 
 

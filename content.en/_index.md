@@ -51,6 +51,13 @@ Now you can try to connect to the network! If you can't connect, please buy a mo
 
 ## Use more stable and faster vpn nodes
 
-- [$5 per year VPN node](https://getfreevpn.info/docs/how-to-use/use-a-stable-vpn-node/)
+- [$5 per year VPN node](https://pay.v2box.pro)
+- [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
+- [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)
+- [Download and use stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)
+- [Download and use v2rayNG](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayNG/)
+- [Download and use v2rayn](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayn/)
+- [Download and use shadowrocket](https://getfreevpn.info/docs/How-to-use/Download-and-use-shadowrocket/)
+- [Download and use hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)
 
 

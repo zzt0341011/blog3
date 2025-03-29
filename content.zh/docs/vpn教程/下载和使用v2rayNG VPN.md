@@ -30,7 +30,7 @@
 - v2rayNG vpn 已设置完成，您现在可以自由访问互联网
 - 您可以尝试访问 [ChatGPT](https://chatgpt.com/)、[YouTube](https://www.youtube.com/)
 - 如果无法连接到互联网，通常是免费的 VPN 节点出现问题
-- 为了获得更好的网络体验，请花费 [5美金 购买7国 VPN 节点](https://bnb.lat/buy/3)
+- 为了获得更好的网络体验，请花费 [5USDT 购买8国 VPN 节点](https://pay.v2box.pro)
 - [下载并使用Karing VPN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8Karing-VPN%E8%BD%AF%E4%BB%B6/)
 - [下载并使用v2rayN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8v2rayN%E8%BD%AF%E4%BB%B6/)
 - [下载和使用v2box vpn](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%92%8C%E4%BD%BF%E7%94%A8v2box-vpn/)
