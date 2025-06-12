@@ -2,6 +2,12 @@
 
 [v2rayN](https://github.com/2dust/v2rayN) 是一款开源的 VPN 软件，安装在 Windows 计算机上。它可以更改您访问互联网时使用的 IP 地址。例如，如果您的国家不支持 [ChatGPT](https://chatgpt.com/)，您可以使用这款软件。v2rayN 类似于 [sing-box](https://sing-box.info/zh)、clash for windows、clash.meta、[hiddify](https://hiddify.me/zh)、[v2box](https://v2box.pro/zh)、shadowrocket、karing、surge、[stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) 等，但它具有许多新功能。它可以隐藏您在网络上的身份，比 **VPN** 更快。如果您需要一个更稳定和安全的网络环境，请使用付费网络节点。v2rayN 支持多种协议，如 shadowrockets、vmess、vless、reality、Trojan、hysteria2 等协议
 
+### 八国稳定节点 年费10usdt
+1. 价格：每年10usdt，包含：美国、法国、英国、德国、保加利亚、新加坡、日本、波兰等国节点
+2. 付款地址：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b    网络选择：Arbitrum One
+3. 截图付款成功页面，给我发邮件：leeulen60@gmail.com
+4. 收到邮件以后，我把vpn节点发送给你
+
 ##  v2rayN 下载
 
 - 如果您无法从 GitHub 下载，请从我的网络磁盘下载

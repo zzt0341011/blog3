@@ -36,7 +36,7 @@ enableGitInfo = true
 [menu]
 # [[menu.before]]
 [[menu.after]]
-  name = "Buy Node For 5$"
+  name = "Buy Node For 10$"
   url = "https://pay.v2box.pro"
   weight = 20
 [params]

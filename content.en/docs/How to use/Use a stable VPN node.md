@@ -1,12 +1,12 @@
 ## Use a faster and more stable VPN node
 
-If you have higher requirements for the network, you don’t want to use a free VPN, you want to use a faster and more stable **VPN** network node, please contact me!
-- My email address：leeulen60@gmail.com
-- [$5 per year VPN node](https://pay.v2box.pro)
-- If you think my free vpn node is good：
-- This is my usdt payment address, used on the trc20 network
-- TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
-![扫码付款](https://pay.v2box.pro/static/img/pay_usdt.png)
+### Stable VPN Nodes in 8 Countries – Annual Fee: 10 USDT
+
+1. **Price:** 10 USDT per year. Includes nodes from the following countries: USA, France, UK, Germany, Bulgaria, Singapore, Japan, and Poland.
+2. **Payment Address:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
+   **Network:** Arbitrum One
+3. Take a screenshot of the successful payment page and send it to this email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
+4. After I receive your email, I will send you the VPN node details.
 
 - [Get a free vpn](https://getfreevpn.info/)
 - [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)

@@ -3,6 +3,11 @@
 
 [Karing](https://github.com/KaringX/karing)是一款VPN软件，基于Clash核心，可以更改您用于访问互联网的IP地址。例如，如果您所在的国家不支持[ChatGPT](https://chatgpt.com/)，可以使用这款软件。Karing类似于V2rayNG、[Sing-Box](https://sing-box.info/zh)、Clash for Windows、[Clash.Meta](https://github.com/MetaCubeX/ClashMetaForAndroid)、[Hiddify](https://hiddify.me/zh)、[V2Box](https://v2box.pro/zh)、Shadowrocket、[Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)、[Surge](https://github.com/Jounce/Surge)等，但它具有许多新功能，可以在互联网上隐藏您的身份，速度比**VPN**更快。如果您需要更稳定和安全的网络环境，请使用付费网络节点。Karing几乎支持所有网络代理协议，如Shadowrockets、Vmess、Vless、Reality、Trojan、Hysteria2等协议
 
+### 八国稳定节点 年费10usdt
+1. 价格：每年10usdt，包含：美国、法国、英国、德国、保加利亚、新加坡、日本、波兰等国节点
+2. 付款地址：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b    网络选择：Arbitrum One
+3. 截图付款成功页面，给我发邮件：leeulen60@gmail.com
+4. 收到邮件以后，我把vpn节点发送给你
 ## Karing VPN下载
 
 - [从GitHub下载Android版本](https://github.com/KaringX/karing/releases/tag/v1.0.27.353)
@@ -15,6 +20,7 @@
 - [点击这里获取并且复制vpn节点](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9vpn%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB/)
 
 ![hiddify0003](https://getfreevpn.info/img/karing导入1.png)
+
 
 - 点击添加配置文件按钮
 - 示例，复制以下连接
