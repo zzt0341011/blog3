@@ -7,7 +7,7 @@
 
 - [通过谷歌Play下载](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
 - [通过苹果商店下载](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
-- [安卓版网盘下载地址 1](https://pan1.mene.lol/s/vZIG)
+- [安卓版网盘下载地址 1](https://pan1.mene.lol/s/k80SQ)
 
 ## v2box 导入 VPN 节点
 

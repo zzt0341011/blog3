@@ -6,7 +6,7 @@
 
 - [Download from Google Play](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
 - [Download from Appstore](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
-- [Network disk download 1](https://pan1.mene.lol/s/vZIG)
+- [Network disk download 1](https://pan1.mene.lol/s/k80SQ)
 
 
 ## v2box import vpn node

@@ -5,7 +5,7 @@
 ## v2box скачать
 
 - [Скачать из Google Play](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
-- [Скачать с сетевого диска 1](https://pan1.mene.lol/s/vZIG)
+- [Скачать с сетевого диска 1](https://pan1.mene.lol/s/k80SQ)
 
 
 ## Импортировать VPN-узел в v2box
