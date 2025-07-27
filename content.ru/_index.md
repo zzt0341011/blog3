@@ -28,13 +28,21 @@ type: docs
 - После получения VPN-узлов, как их импортировать в VPN-программу
 
 
-### Стабильные VPN-узлы из восьми стран – годовая подписка 10 USDT
+## Рекомендуемые VPN-сервисы
 
-1. **Цена:** 10 USDT в год. Включает узлы из следующих стран: США, Франция, Великобритания, Германия, Болгария, Сингапур, Япония, Польша.
-2. **Адрес для оплаты:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
-   **Сеть:** Arbitrum One
-3. Сделайте скриншот страницы с подтверждением успешной оплаты и отправьте его на email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
-4. После получения письма я вышлю вам VPN-узлы.
+| Название сервиса | Цена        | Примечание                    |
+|------------------|-------------|-------------------------------|
+| [Mojie](https://www.mojie.me/#/register?code=BpCuERz0)         | 15 юаней     | 130 ГБ, без ограничения по времени |
+| [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55 юаней     | 600 ГБ, без ограничения по времени |
+| [New Google](https://xingoogle0.cc/auth/register?code=in46IT)   | 20 юаней / полгода | 360 ГБ                  |
+| [Pangolin](https://af001.affcsj.com/#/register?code=kfW7nuyP)   | 50 юаней / год    | 30 ГБ в месяц              |
+| [Flash Cat](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | 98 юаней / год    | 30 ГБ в месяц              |
+| [Marmot](https://tuboshu.io/auth/register?code=6ulsZW)          | 500 юаней    | 5700 ГБ в год              |
+| [Net Express](https://wjkc66.vip?c=REZUOC)                      | 7 юаней      | Без ограничения по времени |
+| [Parker Cloud](https://jump.923ka.com/#login?code=Ax6eLJs9)     | 36 юаней     | Без ограничения по времени |
+| [Direct Link](https://bnb.lat/buy/3)                            | 37 юаней / год   | Неограниченный трафик     |
+
+### leeulen60@gmail.com
 
 
 ## Используйте более стабильные и быстрые VPN-узлы

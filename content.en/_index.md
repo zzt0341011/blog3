@@ -51,13 +51,21 @@ Now you can try to connect to the network! If you can't connect, please buy a mo
 
 ## Use more stable and faster vpn nodes
 
-### Stable VPN Nodes in 8 Countries – Annual Fee: 10 USDT
+## Recommended VPN Services
 
-1. **Price:** 10 USDT per year. Includes nodes from the following countries: USA, France, UK, Germany, Bulgaria, Singapore, Japan, and Poland.
-2. **Payment Address:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
-   **Network:** Arbitrum One
-3. Take a screenshot of the successful payment page and send it to this email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
-4. After I receive your email, I will send you the VPN node details.
+| Service Name | Price | Notes |
+|---|---|---|
+| [Mojie](https://www.mojie.me/#/register?code=BpCuERz0) | 15 RMB | 130G, no time limit |
+| [Baobeiyun](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55 RMB | 600G, no time limit |
+| [Xingoogle](https://xingoogle0.cc/auth/register?code=in46IT) | 20 RMB for half a year | 360G |
+| [Chuanchanjia](https://af001.affcsj.com/#/register?code=kfW7nuyP) | 50 RMB for one year | 30G per month |
+| [Lightning Cat](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | 98 RMB for one year | 30G per month |
+| [Tuboshu](https://tuboshu.io/auth/register?code=6ulsZW) | 500 RMB | 5700G per year |
+| [Wangji Kuaiche](https://wjkc66.vip?c=REZUOC) | 7 RMB | No time limit |
+| [Parker Cloud](https://jump.923ka.com/#login?code=Ax6eLJs9) | 36 RMB | No time limit |
+| [Direct Connect](https://bnb.lat/buy/3) | 37 RMB for one year | Unlimited data |
+
+### leeulen60@gmail.com
 
 - [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
 - [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)
