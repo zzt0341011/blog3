@@ -4,6 +4,23 @@
 
 [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)是一款开源**VPN软件**，可安装在苹果手机上。它可以更改您访问互联网时使用的IP地址。例如，如果您的国家不支持[ChatGPT](https://chatgpt.com/)，您可以使用这款软件。Shadowrocket类似于[sing-box](https://sing-box.info/)、clash for window、[clash.meta](https://github.com/MetaCubeX/ClashMetaForAndroid)、[hiddify](https://hiddify.me/zh)、[v2box](https://v2box.pro/zh)、[v2rayNG](https://github.com/2dust/v2rayNG)、[karing](https://apps.apple.com/us/app/karing/id6472431552)、[surge](https://apps.apple.com/us/app/surge-5/id1442620678)、[stash](https://apps.apple.com/us/app/stash-investing-made-easy/id1017148055)等，但它具有许多新功能。它可以隐藏您在互联网上的身份，速度比**VPN**更快。如果您需要一个更稳定和安全的网络环境，请使用付费网络节点。Shadowrocket支持许多协议，如shadowrockets、vmess、vless、reality、Trojan等协议。
 
+## 机场推荐
+
+| 机场名称 | 价格 | 备注     |
+|------|----------|--------------|
+| [魔戒](https://www.mojie.me/#/register?code=BpCuERz0)    | 15元     | 130G不限时 |
+| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元     | 200G不限时       |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时   |
+| [矿泉水](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c)    | 10元     | 80G不限时   |
+| [新谷歌](https://xingoogle0.cc/auth/register?code=in46IT)    | 20元     | 360G半年       |
+| [闪电猫](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)    | 98元     | 1年360G |
+| [土拔鼠](https://tuboshu.io/auth/register?code=6ulsZW)    | 500元     | 1年5700G |
+| [网际快车](https://wjkc66.vip?c=REZUOC)    | 7元     | 20G不限时       |
+| [牛逼](https://6.66jc.top/#/login?code=sT9kLfc6)    | 13元     | 200G不限时       |
+| [五毛](https://www.freebb.me/#/register?code=HNjWYnFT)    | 24元     | 1000G不限时       |
+| [直连](https://bnb.lat/buy/3)    | 5usdt     | 1年不限量       |
+
+- leeulen60@gmail.com
 ##  shadowrocket vpn下载
 
 - 苹果手机软件通常从苹果应用商店下载

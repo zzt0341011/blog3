@@ -28,21 +28,23 @@ type: docs
 - После получения VPN-узлов, как их импортировать в VPN-программу
 
 
-## Рекомендуемые VPN-сервисы
+## Рекомендуемые прокси-провайдеры
 
-| Название сервиса | Цена        | Примечание                    |
-|------------------|-------------|-------------------------------|
-| [Mojie](https://www.mojie.me/#/register?code=BpCuERz0)         | 15 юаней     | 130 ГБ, без ограничения по времени |
-| [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55 юаней     | 600 ГБ, без ограничения по времени |
-| [New Google](https://xingoogle0.cc/auth/register?code=in46IT)   | 20 юаней / полгода | 360 ГБ                  |
-| [Pangolin](https://af001.affcsj.com/#/register?code=kfW7nuyP)   | 50 юаней / год    | 30 ГБ в месяц              |
-| [Flash Cat](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | 98 юаней / год    | 30 ГБ в месяц              |
-| [Marmot](https://tuboshu.io/auth/register?code=6ulsZW)          | 500 юаней    | 5700 ГБ в год              |
-| [Net Express](https://wjkc66.vip?c=REZUOC)                      | 7 юаней      | Без ограничения по времени |
-| [Parker Cloud](https://jump.923ka.com/#login?code=Ax6eLJs9)     | 36 юаней     | Без ограничения по времени |
-| [Direct Link](https://bnb.lat/buy/3)                            | 37 юаней / год   | Неограниченный трафик     |
+| Название провайдера                                                           | Цена   | Примечание                          |
+| ----------------------------------------------------------------------------- | ------ | ----------------------------------- |
+| [Властелин колец](https://www.mojie.me/#/register?code=BpCuERz0)              | 2 USDT    | 130 ГБ, без ограничения по времени  |
+| [Нунгфу Спринг](https://www.nfsq.us/#/register?code=i1fXTMYk)                 | 2 USDT    | 200 ГБ, без ограничения по времени  |
+| [Облачко](https://web1.bby011.com/#/register?code=8xTTMr2f)                   | 8 USDT    | 600 ГБ, без ограничения по времени  |
+| [Минеральная вода](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1 USDT    | 80 ГБ, без ограничения по времени   |
+| [Новый Google](https://xingoogle0.cc/auth/register?code=in46IT)               | 3 USDT    | 360 ГБ на 6 месяцев                 |
+| [Молниеносный кот](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)    | 8 USDT    | 360 ГБ на 1 год                     |
+| [Суслик](https://tuboshu.io/auth/register?code=6ulsZW)                        | 70 USDT   | 5700 ГБ в год                       |
+| [Интернет-экспресс](https://wjkc66.vip?c=REZUOC)                              | 1 USDT     | 20 ГБ, без ограничения по времени   |
+| [Крутой](https://6.66jc.top/#/login?code=sT9kLfc6)                            | 2 USDT    | 200 ГБ, без ограничения по времени  |
+| [Пять Мао](https://www.freebb.me/#/register?code=HNjWYnFT)                    | 3 USDT    | 1000 ГБ, без ограничения по времени |
+| [Прямое подключение](https://bnb.lat/buy/3)                                   | 5 USDT | Безлимит на 1 год                   |
 
-### leeulen60@gmail.com
+* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 
 
 ## Используйте более стабильные и быстрые VPN-узлы
