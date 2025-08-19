@@ -5,17 +5,28 @@
 
 
 
-### 八国稳定节点 年费10usdt
-1. 价格：每年10usdt，包含：美国、法国、英国、德国、保加利亚、新加坡、日本、波兰等国节点
-2. 付款地址：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b    网络选择：Arbitrum One
-3. 截图付款成功页面，给我发邮件：leeulen60@gmail.com
-4. 收到邮件以后，我把vpn节点发送给你
+
 ## Karing VPN下载
 
 - [从GitHub下载Android版本](https://github.com/KaringX/karing/releases/tag/v1.0.27.353)
 - [从App Store下载苹果版本](https://apps.apple.com/us/app/karing/id6472431552)
 - [从网盘下载windows版本-karing vpn](https://pan1.mene.lol/s/r31HP)
 
+## 机场推荐
+
+| 机场名称 | 价格 | 备注     |
+|------|----------|--------------|
+| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元    | 200G不限时       |
+| [星轨](https://bd.srcloud.art/#/register?code=fvyGkr5j)    | 12元     | 60G不限时       |
+| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)    | 38元     | 100G不限时       |
+| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0)    | 37元     | 200G不限时      |
+| [自由猫](https://us.freecat.cc/register?code=czdF7PXY)    | 50元   | 500G不限时   |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时 |
+| [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6)    | 13元     | 200G不限时   |
+| [五毛](https://www.freebb.me/#/register?code=HNjWYnFT)    | 24元     | 1000G不限时     |
+| [直连](https://bnb.lat/buy/3)    | 5usdt     | 1年不限量       |
+
+- leeulen60@gmail.com
 ## Karing VPN导入VPN节点
 
 - 这里演示如何在karing vpn中导入vpn节点
