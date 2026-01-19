@@ -1,74 +1,85 @@
 ## v2rayN Introduction
 
-[v2rayN](https://github.com/2dust/v2rayN) is an open source vpn software. It is installed on a windows computer. It can change the ip address you use to access the internet. For example, if your country does not support chatgpt, you can use this software. v2rayN is similar to [sing-box](https://sing-box.sagernet.org/), clash for window, [clash.meta](https://github.com/MetaCubeX/ClashMetaForAndroid), hiddify, [v2box](https://v2box.pro/), shadowrocket, [karing](https://apps.apple.com/us/app/karing/id6472431552), surge, stash, etc., but it has many new features. It can hide your identity on the network. It is faster than VPN. If you need a more stable and secure network environment, please use a paid network node. v2rayN supports many protocols, such as shadowrockets, vmess, vless, reality, Trojan, hysteria2 and other protocols.
+[v2rayN](https://github.com/2dust/v2rayN) is an open-source VPN software installed on Windows computers. It can change the IP address you use when accessing the internet. For example, if [ChatGPT](https://chatgpt.com/) is not supported in your country, you can use this software to access it. v2rayN is similar to [sing-box](https://sing-box.info/), Clash for Windows, clash.meta, [hiddify](https://hiddify.me/), [v2box](https://v2box.pro/), Shadowrocket, Karing, Surge, and [Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349), but it offers many new features. It can hide your identity on the internet and is faster than a traditional **VPN**. If you need a more stable and secure network environment, it is recommended to use paid network nodes. v2rayN supports multiple protocols such as Shadowsocks, VMess, [VLESS](https://vless.app), Reality, Trojan, Hysteria2, and more.
 
-##  v2rayN download
+![v2rayN-001.jpg](../../../_resources/v2rayN-001-1.jpg)
 
-- If you cannot download from GitHub, please download from my network disk
+## Airport Recommendations
 
-- [Download from github](https://github.com/2dust/v2rayN/releases/download/6.55/v2rayN-With-Core.zip)
-- [Download through network drive 1](https://pan1.mene.lol/s/77GTX)
+* The following airports charge based on traffic usage, and their websites provide tutorials on software usage and installation.
+* After purchasing traffic, there is no time limit; the traffic is valid until it is fully used.
+* If a website cannot be accessed, it means it has been blocked—just switch to another one.
 
-## Recommended Services
+| Name | Price | Traffic | Nodes |
+| :--- | :--- | :--- | :--- |
+| [North America Airport](https://www.northamericanairport-official-mirror.shop/#/register?code=j2rr2X4T) | 10 CNY | 1000G | 35 |
+| [One Yuan Relay](https://yyzz.ink/#/register?code=mqini9Q0) | 12 CNY | 1 Year | 40 |
+| [996 Cloud](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12 CNY | 1 Year | 42 |
+| [One Cent](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 CNY | 100G | 40 |
+| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6) | 14 CNY | 200G | 41 |
+| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15 CNY | 130G | 48 |
+| [Speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 CNY | 100G | 42 |
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 15 CNY | 200G | 32 |
+| [NetExpress](https://wjkc66.vip?c=REZUOC) | 16 CNY | 100G | 54 |
+| [Loss Airport](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 CNY | 1000G | 37 |
+| [Kitty](https://kitty.su/#/register?code=FodKng1b) | 24 CNY | 1 Year | 42 |
+| [High-Speed Airport](https://jsjc.cfd/#/register?code=w7rsHzIL) | 30 CNY | 2000G | 35 |
+| [Yuyun Airport](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 38 CNY | 200G | 32 |
+| [Ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40 CNY | 100G | 70 |
+| [Super Value](https://cshjc.shop/register?code=GadIbTHc) | 51 CNY | 666G | 40 |
+| [Baobei Cloud](https://web1.bby004.com/#/register?code=WRvmmqIu) | 55 CNY | 600G | 64 |
+| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 CNY | 512G | 46 |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5) | 98 CNY | 280G | 140 |
 
-* The following providers charge based on data usage, and their websites include tutorials on installation and usage.
-* After purchasing data, there’s no time limit — you can use it until the data runs out.
+- [leeulen60@gmail.com](leeulen60@gmail.com)
 
-| Name                                                                          | Price   | Data | Number of Nodes |
-| :---------------------------------------------------------------------------- | :------ | :--- | :-------------- |
-| [Mojie](https://mojie.kim/register?aff=BpCuERz0)                              | 1 RMB   | 2G   | 48              |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | 4.5 RMB | 10G  | 42              |
-| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | 7 RMB   | 20G  | 54              |
-| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | 12 RMB  | 100G | 40              |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk)                 | 15 RMB  | 200G | 30              |
-| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 RMB  | 100G | 80              |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | 55 RMB  | 600G | 64              |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | 40 RMB  | 100G | 70              |
-| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | 68 RMB  | 512G | 46              |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | 98 RMB  | 280G | 140             |
+## v2rayN Download
 
-* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
+- If you cannot download from GitHub, please download it from my cloud drive.
 
-## v2rayN import node and use
+- [Download from GitHub](https://github.com/2dust/v2rayN/releases/download/6.55/v2rayN-With-Core.zip)
+- [Download via Cloud Drive](https://pan1.mene.lol/s/8WEiK)
 
-* Copy and import into the software, then you can use it
+## Buying Nodes for v2rayN and Using Them
 
-* All nodes are sourced from the internet
+- **v2rayN** is a proxy client software.
+- You can only use it after importing node servers.
+- Here we recommend 996 Cloud. [Click here to open the 996 Cloud official website](https://1.jnk.ink/oDZqvm) and register an account using your email.
+- This airport has been running stably for 3 years and is affordable, costing only 14 CNY per year.
 
-* If you need stable nodes, please purchase a subscription service
+![v2rayN-002.jpg](https://getfreevpn.info/img/v2rayN-002.jpg)
 
-* Node link: [https://getfreevpn.info/jiedian.txt](https://sing-box.info/jiedian.txt)
+- Click **Store**, select the annual plan. The monthly traffic is 100G, which is sufficient for most users.
+- This is an annual plan, payable via Alipay or WeChat Pay.
 
+![v2rayN-003.jpg](https://getfreevpn.info/img/v2rayN-003.jpg)
 
+- After successful payment, click **Dashboard**, scroll down, and click **Copy Subscription**.
+- Open the software, click the black plus (+) button in the interface to add a subscription.
+- Set the alias to **996 Cloud**. Paste the URL you just copied, then click **OK** to save.
 
-- Install the software, then open the software, click on servers
+![v2rayN-004.jpg](https://getfreevpn.info/img/v2rayN-004.jpg)
 
-![v2rayn-en-001.png](https://getfreevpn.info/img/v2rayn-en-001.png)
+- You need to use a proxy to update the subscription. If you don’t have one, copy the temporary proxy below and paste it into the software using Ctrl + V.
+- Then enable the proxy.
 
-- Right-click on the node with the mouse, then left-click on "Set as active server"
-
-![v2rayn-en-002.png](https://getfreevpn.info/img/v2rayn-en-002.png)
-
-- At the bottom of the v2rayN software, find the system proxy option, then click on "Automatically configure system proxy"
-
-![v2rayn-en-003.png](https://getfreevpn.info/img/v2rayn-en-003.png)
-
-### Stable VPN Nodes in 8 Countries – Annual Fee: 10 USDT
-
-1. **Price:** 10 USDT per year. Includes nodes from the following countries: USA, France, UK, Germany, Bulgaria, Singapore, Japan, and Poland.
-2. **Payment Address:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
-   **Network:** Arbitrum One
-3. Take a screenshot of the successful payment page and send it to this email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
-4. After I receive your email, I will send you the VPN node details.
+```
+vless://931884c4-494f-4f35-ae55-10ae38f3da95@bjly.mene.lol:53518?type=tcp&security=reality&pbk=zFZlzd84FwymBun_YXSLNNz83vGJnUGi_34doZWr3Ac&fp=random&sni=tesla.com&sid=b83ffb&spx=%2F&flow=xtls-rprx-vision#Bulgaria--rea--Client001%20-%20Cloned-200G
+```
 
 
+![v2rayN-005.jpg](https://getfreevpn.info/img/v2rayN-005.jpg)
 
-- Alright, now you can use my proxy IP address to access the internet. Go ahead and give it a try!
-- [Click here to get more free v2rayN nodes](https://getfreevpn.info/docs/How-to-use/Get-free-VPN-node/)
-- [Get a free vpn](https://getfreevpn.info/)
-- [Download and use karing](https://getfreevpn.info/docs/How-to-use/Download-and-use-karing/)
-- [Download and use v2box](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2box/)
-- [Download and use stash](https://getfreevpn.info/docs/How-to-use/Download-and-use-stash/)
-- [Download and use v2rayNG](https://getfreevpn.info/docs/How-to-use/Download-and-use-v2rayNG/)
-- [Download and use shadowrocket](https://getfreevpn.info/docs/How-to-use/Download-and-use-shadowrocket/)
-- [Download and use hiddify](https://getfreevpn.info/docs/How-to-use/Download-and-use-hiddify/)
+- After a successful connection, click **Subscription Group**, then click **Update All Subscriptions (via Proxy)**.
+
+![v2rayN-006.jpg](https://getfreevpn.info/img/v2rayN-006.jpg)
+
+- You can see that there are a total of 30 nodes across different regions, all with very low latency.
+
+![v2rayN-007.jpg](https://getfreevpn.info/img/v2rayN-007.jpg)
+
+- To use a specific server, right-click the node and select **Set as Active Server**.
+
+![v2rayN-008.jpg](https://getfreevpn.info/img/v2rayN-008.jpg)
+
+### Great! You can now use my proxy IP address to access the internet. Give it a try!
