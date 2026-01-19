@@ -2,7 +2,7 @@
 
 [v2rayN](https://github.com/2dust/v2rayN) — это программа VPN с открытым исходным кодом, устанавливаемая на компьютеры под управлением Windows. Она позволяет изменять IP-адрес, используемый при доступе к интернету. Например, если в вашей стране не поддерживается [ChatGPT](https://chatgpt.com/), вы можете воспользоваться этим программным обеспечением. v2rayN похож на [sing-box](https://sing-box.info/)、clash for windows、clash.meta、[hiddify](https://hiddify.me/)、[v2box](https://v2box.pro/)、shadowrocket、karing、surge、[stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) и другие, но при этом обладает множеством новых функций. Он способен скрывать вашу сетевую идентификацию и работает быстрее, чем обычный **VPN**. Если вам требуется более стабильная и безопасная сетевая среда, рекомендуется использовать платные узлы. v2rayN поддерживает различные протоколы, такие как shadowrocket、vmess、[vless](https://vless.app)、reality、Trojan、hysteria2 и другие.
 
-![v2rayN-001.jpg](../../../_resources/v2rayN-001-2.jpg)
+![v2rayN-001.jpg](https://getfreevpn.info/img/v2rayN-001.jpg)
 
 ## Рекомендации по аэропортам (провайдерам)
 
