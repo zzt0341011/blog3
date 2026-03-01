@@ -12,24 +12,17 @@
 
 | 名 称 | 价 格 | 流 量 | 节点数 |
 | :--- | :--- | :--- | :--- |
-| [北美机场](https://www.northamericanairport-official-mirror.shop/#/register?code=j2rr2X4T) | 10元 | 1000G | 35个 |
-| [一元中转](https://yyzz.ink/#/register?code=mqini9Q0) | 12元 | 1年 | 40个 |
-| [996云](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12元 | 1年 | 42个 |
-| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 40个 |
-| [牛逼](https://6.66jc.top/#/login?code=sT9kLfc6) | 14元 | 200G | 41个 |
-| [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15元 | 130G | 48个 |
+| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 30个 |
+| [牛逼](https://1.jnk.ink/LYet7x) | 14元 | 200G | 31个 |
+| [农夫山泉](https://1.jnk.ink/i1fXTMYk)    | 15元   | 200G |40个|
+| [魔戒](https://1.jnk.ink/L4q20S) | 15元 | 130G | 48个 |
 | [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15元 | 100G | 42个 |
-| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元   | 200G |32个|
 | [网际快车](https://wjkc66.vip?c=REZUOC) | 16元 | 100G | 54个 |
 | [赔钱机场](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19元 | 1000G | 37个 |
-| [kitty](https://kitty.su/#/register?code=FodKng1b) | 24元 | 1年 | 42个 |
-| [极速机场](https://jsjc.cfd/#/register?code=w7rsHzIL) | 30元 | 2000G | 35个 |
-| [渔云机场](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 38元 | 200G | 32个 |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40元 | 100G | 70个 |
-| [超实惠](https://cshjc.shop/register?code=GadIbTHc) | 51元 | 666G | 40个 |
-| [宝贝云](https://web1.bby004.com/#/register?code=WRvmmqIu) | 55元 | 600G | 64个 |
+| [一元中转](https://yyzz.ink/#/register?code=mqini9Q0) | 30元 | 200年 | 40个 |
+| [宝贝云](https://1.jnk.ink/xxPwfy) | 55元 | 600G | 64个 |
 | [千速猫](https://tmsreta.top/#/register?code=mmgD0jY7) | 68元 | 512G | 46个 |
-| [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 98元 | 280G | 140个 |
+| [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
 
 - [leeulen60@gmail.com](leeulen60@gmail.com)
 
