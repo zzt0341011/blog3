@@ -10,7 +10,7 @@ Stash 可以在 iOS、tvOS 和 macOS 上为局域网内的其他设备提供代�
 
 每当使用clash订阅的时候，有时候会出现，提示文件配置无效的情况，
 
-![Snipaste_33333.jpg](../../../_resources/Snipaste_33333-1.jpg)
+![Snipaste_33333.jpg](https://getfreevpn.info/img/Snipaste_33333-1.jpg)
 
 ## 解决方法 正确的配置文件
 
