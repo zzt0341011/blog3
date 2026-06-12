@@ -26,16 +26,14 @@
 
 | 名 称 | 价 格 | 流 量 | 节点数 |
 | :--- | :--- | :--- | :--- |
-| [魔戒](https://mojie.kim/register?aff=BpCuERz0) | 1元 | 2G | 48个 |
-| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0) | 4.5元 | 10G | 42个 |
-| [网际快车](https://wjkc66.vip?c=REZUOC) | 7元 | 20G | 54个 |
-| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 40个 |
-| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk) | 15元 | 200G | 30个 |
-| [飞兔](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30元 | 100G | 80个 |
-| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 64个 |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40元 | 100G | 70个 |
-| [千速猫](https://tmsreta.top/#/register?code=mmgD0jY7) | 68元 | 512G | 46个 |
-| [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 98元 | 280G | 140个 |
+| [魔戒](https://1.jnk.ink/L4q20S) | 1元 | 1G | 30个 |
+| [网际快车](https://1.jnk.ink/ad2RVl) | 7元 | 20G | 54个 |
+| [牛逼](https://1.jnk.ink/LYet7x) | 14元 | 200G | 31个 |
+| [飞兔](https://1.jnk.ink/bbXkiN) | 30元 | 100G | 80个 |
+| [农夫山泉](https://1.jnk.ink/i1fXTMYk)    | 45元   | 200G |40个|
+| [宝贝云](https://1.jnk.ink/xxPwfy) | 55元 | 600G | 64个 |
+| [自由猫](https://1.jnk.ink/haO8Dr) | 89元 | 200G | 71个 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | 99元 | 1000G | 82个 |
 
 - leeulen60@gmail.com
 - [下载并使用Karing VPN软件](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%B9%B6%E4%BD%BF%E7%94%A8Karing-VPN%E8%BD%AF%E4%BB%B6/)
