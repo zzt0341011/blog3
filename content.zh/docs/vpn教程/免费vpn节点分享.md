@@ -18,17 +18,14 @@
 
 | 名 称 | 价 格 | 流 量 | 节点数 |
 | :--- | :--- | :--- | :--- |
-| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 30个 |
+| [魔戒](https://1.jnk.ink/L4q20S) | 1元 | 1G | 30个 |
+| [网际快车](https://1.jnk.ink/ad2RVl) | 7元 | 20G | 54个 |
 | [牛逼](https://1.jnk.ink/LYet7x) | 14元 | 200G | 31个 |
-| [农夫山泉](https://1.jnk.ink/i1fXTMYk)    | 15元   | 200G |40个|
-| [魔戒](https://1.jnk.ink/L4q20S) | 15元 | 130G | 48个 |
-| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15元 | 100G | 42个 |
-| [网际快车](https://wjkc66.vip?c=REZUOC) | 16元 | 100G | 54个 |
-| [赔钱机场](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19元 | 1000G | 37个 |
-| [一元中转](https://yyzz.ink/#/register?code=mqini9Q0) | 30元 | 200年 | 40个 |
+| [飞兔](https://1.jnk.ink/bbXkiN) | 30元 | 100G | 80个 |
+| [农夫山泉](https://1.jnk.ink/i1fXTMYk)    | 45元   | 200G |40个|
 | [宝贝云](https://1.jnk.ink/xxPwfy) | 55元 | 600G | 64个 |
-| [千速猫](https://tmsreta.top/#/register?code=mmgD0jY7) | 68元 | 512G | 46个 |
-| [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
+| [自由猫](https://1.jnk.ink/haO8Dr) | 89元 | 200G | 71个 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | 99元 | 1000G | 82个 |
 
 - leeulen60@gmail.com
 - [如何使用usdt进行付款？](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
