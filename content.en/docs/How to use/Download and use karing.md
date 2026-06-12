@@ -88,17 +88,16 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInBheS52MmJveC5wcm8iLA0KICAiYWRkIjogIjE4
 
 ## Recommended Proxy Providers
 
-| Service Provider | Price | Notes |
-|---|---|---|
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200G unlimited time |
-| [Suda](https://mala.sudatech.store/register?code=3DYnOBtE) | 2USDT | 100G unlimited time |
-| [Mineral Water](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1USDT | 80G unlimited time |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 5USDT | 100G unlimited time |
-| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20G unlimited time |
-| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80G unlimited time |
-| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500G unlimited time |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600G unlimited time |
-| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | Unlimited data for 1 year |
+| Name | Price | Traffic | Nodes |
+| :--- | :--- | :--- | :--- |
+| [Mojie](https://1.jnk.ink/L4q20S) | ¥1 | 1GB | 30 |
+| [Wangji Express](https://1.jnk.ink/ad2RVl) | ¥7 | 20GB | 54 |
+| [Niubi](https://1.jnk.ink/LYet7x) | ¥14 | 200GB | 31 |
+| [Feitu](https://1.jnk.ink/bbXkiN) | ¥30 | 100GB | 80 |
+| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | ¥45 | 200GB | 40 |
+| [Baobei Cloud](https://1.jnk.ink/xxPwfy) | ¥55 | 600GB | 64 |
+| [Freedom Cat](https://1.jnk.ink/haO8Dr) | ¥89 | 200GB | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | ¥99 | 1000GB | 82 |
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 
