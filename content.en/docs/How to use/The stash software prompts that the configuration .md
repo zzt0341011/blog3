@@ -12,7 +12,7 @@ Stash can provide proxy services for other devices within the local area network
 
 Sometimes, when using a Clash subscription, you might encounter a prompt indicating an invalid configuration file.
 
-![Snipaste_33333.jpg](../../../_resources/Snipaste_33333-2.jpg)
+![Snipaste_33333.jpg](https://getfreevpn.info/img/Snipaste_33333-1.jpg)
 
 ## Solution: Correct Configuration File
 
