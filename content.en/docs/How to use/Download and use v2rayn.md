@@ -12,24 +12,14 @@
 
 | Name | Price | Traffic | Nodes |
 | :--- | :--- | :--- | :--- |
-| [North America Airport](https://www.northamericanairport-official-mirror.shop/#/register?code=j2rr2X4T) | 10 CNY | 1000G | 35 |
-| [One Yuan Relay](https://yyzz.ink/#/register?code=mqini9Q0) | 12 CNY | 1 Year | 40 |
-| [996 Cloud](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12 CNY | 1 Year | 42 |
-| [One Cent](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 CNY | 100G | 40 |
-| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6) | 14 CNY | 200G | 41 |
-| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15 CNY | 130G | 48 |
-| [Speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 CNY | 100G | 42 |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 15 CNY | 200G | 32 |
-| [NetExpress](https://wjkc66.vip?c=REZUOC) | 16 CNY | 100G | 54 |
-| [Loss Airport](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 CNY | 1000G | 37 |
-| [Kitty](https://kitty.su/#/register?code=FodKng1b) | 24 CNY | 1 Year | 42 |
-| [High-Speed Airport](https://jsjc.cfd/#/register?code=w7rsHzIL) | 30 CNY | 2000G | 35 |
-| [Yuyun Airport](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 38 CNY | 200G | 32 |
-| [Ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40 CNY | 100G | 70 |
-| [Super Value](https://cshjc.shop/register?code=GadIbTHc) | 51 CNY | 666G | 40 |
-| [Baobei Cloud](https://web1.bby004.com/#/register?code=WRvmmqIu) | 55 CNY | 600G | 64 |
-| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 CNY | 512G | 46 |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5) | 98 CNY | 280G | 140 |
+| [Mojie](https://1.jnk.ink/L4q20S) | ¥1 | 1GB | 30 |
+| [Wangji Express](https://1.jnk.ink/ad2RVl) | ¥7 | 20GB | 54 |
+| [Niubi](https://1.jnk.ink/LYet7x) | ¥14 | 200GB | 31 |
+| [Feitu](https://1.jnk.ink/bbXkiN) | ¥30 | 100GB | 80 |
+| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | ¥45 | 200GB | 40 |
+| [Baobei Cloud](https://1.jnk.ink/xxPwfy) | ¥55 | 600GB | 64 |
+| [Freedom Cat](https://1.jnk.ink/haO8Dr) | ¥89 | 200GB | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | ¥99 | 1000GB | 82 |
 
 - [leeulen60@gmail.com](leeulen60@gmail.com)
 
