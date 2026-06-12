@@ -1,6 +1,6 @@
 ### 八国稳定节点 年费10usdt
 1. 价格：每年10usdt，包含：美国、法国、英国、德国、保加利亚、新加坡、日本、波兰等国节点
-2. 付款地址：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b    网络选择：Arbitrum One
+2. 付款地址：0x68AE1215B05Be228A035174db54aC44ebE4364dd    网络选择：Arbitrum One
 3. 截图付款成功页面，给我发邮件：leeulen60@gmail.com
 4. 收到邮件以后，我把vpn节点发送给你
 
