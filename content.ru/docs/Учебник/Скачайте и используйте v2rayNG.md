@@ -65,25 +65,16 @@ v2rayNG по функциональности похож на [sing-box](https:/
 * После покупки трафика ограничений по времени нет — используйте до полного расходования
 * Если сайт недоступен, значит он заблокирован — просто выберите другой
 
-| Название | Цена | Трафик | Кол-во узлов |
+| Название | Цена | Трафик | Узлы |
 | :--- | :--- | :--- | :--- |
-| [Североамериканский аэропорт](https://www.northamericanairport-official-mirror.shop/#/register?code=j2rr2X4T) | ¥10 | 1000G | 35 |
-| [Один юань (транзит)](https://yyzz.ink/#/register?code=mqini9Q0) | ¥12 | 1 год | 40 |
-| [996 Cloud](https://dash.996cloud.top/#/register?code=WO0oVqnE) | ¥12 | 1 год | 42 |
-| [One Fen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | ¥12 | 100G | 40 |
-| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6) | ¥14 | 200G | 41 |
-| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | ¥15 | 130G | 48 |
-| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | ¥15 | 100G | 42 |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | ¥15 | 200G | 32 |
-| [Interstellar Express](https://wjkc66.vip?c=REZUOC) | ¥16 | 100G | 54 |
-| [Убыточный аэропорт](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | ¥19 | 1000G | 37 |
-| [kitty](https://kitty.su/#/register?code=FodKng1b) | ¥24 | 1 год | 42 |
-| [Скоростной аэропорт](https://jsjc.cfd/#/register?code=w7rsHzIL) | ¥30 | 2000G | 35 |
-| [Fisher Cloud](https://cloudfisher.net/web/#/login?code=NatdlqpR) | ¥38 | 200G | 32 |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | ¥40 | 100G | 70 |
-| [Супервыгодный](https://cshjc.shop/register?code=GadIbTHc) | ¥51 | 666G | 40 |
-| [Baby Cloud](https://web1.bby004.com/#/register?code=WRvmmqIu) | ¥55 | 600G | 64 |
-| [Thousand Speed Cat](https://tmsreta.top/#/register?code=mmgD0jY7) | ¥68 | 512G | 46 |
+| [Моцзе](https://1.jnk.ink/L4q20S) | 1 ¥ | 1 ГБ | 30 |
+| [Ванцзи Экспресс](https://1.jnk.ink/ad2RVl) | 7 ¥ | 20 ГБ | 54 |
+| [Нюби](https://1.jnk.ink/LYet7x) | 14 ¥ | 200 ГБ | 31 |
+| [Фэйту](https://1.jnk.ink/bbXkiN) | 30 ¥ | 100 ГБ | 80 |
+| [Нунфу Спринг](https://1.jnk.ink/i1fXTMYk) | 45 ¥ | 200 ГБ | 40 |
+| [Баобэй Клауд](https://1.jnk.ink/xxPwfy) | 55 ¥ | 600 ГБ | 64 |
+| [Фридом Кэт](https://1.jnk.ink/haO8Dr) | 89 ¥ | 200 ГБ | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | 99 ¥ | 1000 ГБ | 82 |
 
 - leeulen60@gmail.com
 
