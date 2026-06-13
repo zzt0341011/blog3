@@ -8,7 +8,7 @@ type: docs
 
 虽然免费的 VPN 不需要花费金钱，但它们也有许多限制和风险，例如窃取用户信息、使用黑客技术、出售用户带宽，或者无法访问特定网站或应用程序，如 [YouTube](https://www.youtube.com/)、Facebook、Netflix、Amazon 等。当然，这并不总是如此——一些免费的 VPN 非常受欢迎且可信，比如 [Proton VPN](https://protonvpn.com/)、TunnelBear VPN、Hide.me 和 [NordVPN](https://protonvpn.com/)。
 
-此外，还有一些客户端软件程序，允许您导入免费的 VPN 节点或付费节点以充当 VPN，从而实现访问外部互联网。有很多这样的应用，包括 v2rayNG、[v2box](https://v2box.pro/)、Shadowrocket、[sing-box](https://sing-box.info/zh)、Stash 和 [Hiddify](https://hiddify.me/zh/)。
+此外，还有一些客户端软件程序，允许您导入免费的 VPN 节点或付费节点以充当 VPN，从而实现访问外部互联网。有很多这样的应用，包括 v2rayNG、[v2box](https://v2box.pro/)、Shadowrocket、[sing-box](https://sing-box.info/zh)、Stash 、[clash party](https://mihomoparty.pro/zh)和 [Hiddify](https://hiddify.me/zh/)。
 
 以下是一些推荐的免费 **VPN 客户端**。
 
