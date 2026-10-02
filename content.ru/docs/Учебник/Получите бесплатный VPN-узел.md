@@ -1,4 +1,4 @@
-## Бесплатные узлы vpn, обновлено 22/09/2026
+## Бесплатные узлы vpn, обновлено 02/10/2026
 
 ### Бесплатные узлы, протестированы и доступны в тот же день, просто импортируйте их в клиент sing-box, чтобы использовать
 
@@ -12,22 +12,17 @@
 
 ```
 
-vless://eeb6823c-b926-4ea2-866a-5542edd26e59@cf.877774.xyz:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com
-vless://eeb6823c-b926-4ea2-866a-5542edd26e59@store.ubi.com:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERGOFx1RDgzQ1x1RERFQyBTR1x1NjVCMFx1NTJBMFx1NTc2MSIsDQogICJhZGQiOiAiMjAwMTpiYzg6MzJkNzoyMjU6OjMiLA0KICAicG9ydCI6ICI1NTAwOSIsDQogICJpZCI6ICJjZDgwZDBhNC1hOGVmLTQ0OTItYjk1Ni1kYTgyYTZjZWNhZjkiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogIiIsDQogICJwYXRoIjogIi8wek5XNTZzRiIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
-vless://1d16c6e0-1bbe-435b-b661-90043fee999c@185.193.29.123:443?encryption=none&security=tls&sni=notls.lukongtou.eu.org&type=ws&host=notls.lukongtou.eu.org&path=Telegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%BA%F0%9F%87%B8US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
-vless://f55ce6cc-3f6b-40fc-9e3b-abe26db17009@18.239.134.69:80?encryption=none&security=none&type=ws&host=d2e1v87ko56lyw.cloudfront.net%3Aassets.opensignal.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
-vless://1d16c6e0-1bbe-435b-b661-90043fee999c@155.248.168.35:18122?encryption=none&security=tls&sni=notls.lukongtou.eu.org&type=ws&host=notls.lukongtou.eu.org&path=Telegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AF%F0%9F%87%B5JP%E6%97%A5%E6%9C%AC%E4%B8%A8yoyapai.com
-vless://1d16c6e0-1bbe-435b-b661-90043fee999c@38.47.96.220:11424?encryption=none&security=tls&sni=notls.lukongtou.eu.org&type=ws&host=notls.lukongtou.eu.org&path=Telegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AF%F0%9F%87%B5JP%E6%97%A5%E6%9C%AC%E4%B8%A8yoyapai.com
-vless://26beb784-a664-4c3e-becf-0f0c12568b62@91.193.58.243:80?encryption=none&security=none&type=ws&host=twilight-poetry-2bfe.218-699.workers.dev&path=%2Fpyip%3DTelegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AD%F0%9F%87%B0HK%E9%A6%99%E6%B8%AF%E4%B8%A8yoyapai.com
-vless://26beb784-a664-4c3e-becf-0f0c12568b62@91.193.58.246:80?encryption=none&security=none&type=ws&host=twilight-poetry-2bfe.218-699.workers.dev&path=%2Fpyip%3DTelegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AD%F0%9F%87%B0HK%E9%A6%99%E6%B8%AF%E4%B8%A8yoyapai.com
-vless://26beb784-a664-4c3e-becf-0f0c12568b62@91.193.58.209:80?encryption=none&security=none&type=ws&host=twilight-poetry-2bfe.218-699.workers.dev&path=%2Fpyip%3DTelegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AD%F0%9F%87%B0HK%E9%A6%99%E6%B8%AF%E4%B8%A8yoyapai.com
-vless://26beb784-a664-4c3e-becf-0f0c12568b62@91.193.58.197:80?encryption=none&security=none&type=ws&host=twilight-poetry-2bfe.218-699.workers.dev&path=%2Fpyip%3DTelegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AD%F0%9F%87%B0HK%E9%A6%99%E6%B8%AF%E4%B8%A8yoyapai.com
-vless://26beb784-a664-4c3e-becf-0f0c12568b62@91.193.58.179:80?encryption=none&security=none&type=ws&host=twilight-poetry-2bfe.218-699.workers.dev&path=%2Fpyip%3DTelegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AD%F0%9F%87%B0HK%E9%A6%99%E6%B8%AF%E4%B8%A8yoyapai.com
-vless://5eecb34f-c905-4c77-b7fb-d830b451cd11@141.133.172.222:20342?encryption=none&security=none&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9C%8B%E8%B3%93%E5%88%A9%E5%A4%A7%E5%AD%B8%E4%B8%A8yoyapai.com
-vless://1d16c6e0-1bbe-435b-b661-90043fee999c@89.125.244.28:443?encryption=none&security=tls&sni=notls.lukongtou.eu.org&type=ws&host=notls.lukongtou.eu.org&path=Telegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AF%F0%9F%87%B5JP%E6%97%A5%E6%9C%AC%E7%AF%80%E9%BB%9E%E4%B8%A8yoyapai.com
-vless://1d16c6e0-1bbe-435b-b661-90043fee999c@154.197.88.253:443?encryption=none&security=tls&sni=notls.lukongtou.eu.org&type=ws&host=notls.lukongtou.eu.org&path=Telegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AF%F0%9F%87%B5JP%E6%97%A5%E6%9C%AC%E7%AF%80%E9%BB%9E%E4%B8%A8yoyapai.com
-vless://9419f782-b18e-4c4b-ae95-a7a279fd021f@91.193.58.93:443?encryption=none&security=tls&sni=jamph131-1228.pages.dev&type=ws&host=jamph131-1228.pages.dev&path=Telegram-WangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AD%F0%9F%87%B0HK%E9%A6%99%E6%B8%AF%E7%AF%80%E9%BB%9E%E4%B8%A8yoyapai.com
+vless://06278d74-9385-42e8-be1b-49c78ebc49ea@snapp.matialz.ir:443?encryption=none&security=tls&sni=snapp.matialz.ir&alpn=http%2F1.1&fp=chrome&type=ws&host=snapp.matialz.ir&path=%2Fpgcfws-d7k#vless-1626652577
+vless://454431fc-71e2-42b1-b375-5b55dd06666a@sg.monkora.org:443?encryption=none&security=reality&sni=sg.monkora.org&fp=firefox&pbk=aUdvs6o4PHN6jmdkIKBA2rHsN_7l8W2SaDfNgzn-BwU&type=tcp&headerType=none#vless-1627021340
+hysteria2://4729b4c8-1790-11eb-8684-f23c913c8d2b@4da82491-tmm5c0-ts40sw-14g76.sg7.hyhuawei.com:443?sni=4da82491-tmm5c0-ts40sw-14g76.sg7.hyhuawei.com&insecure=1#hysteria2-1623652192
+hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@ec11408c-tmm5c0-ttyyk7-1h0r9.sg7.hyhuawei.com:443?sni=ec11408c-tmm5c0-ttyyk7-1h0r9.sg7.hyhuawei.com&insecure=1#hysteria2-1623652237
+vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@nl119.mech-pro.online:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl119.mech-pro.online&fp=firefox&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1616318602
+hysteria2://c3dc8d26-ab2b-11ec-a8bf-f23c91cfbbc9@57a8371c-tmm5c0-tqbai3-1hpo0.sg7.hyhuawei.com:443?sni=57a8371c-tmm5c0-tqbai3-1hpo0.sg7.hyhuawei.com&insecure=1#hysteria2-1623483819
+vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@31.59.217.119:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl119.mech-pro.online&fp=firefox&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1615951575
+hysteria2://6a3fe9d0-0d68-4f29-ae99-5771d4217a45@de1.xiaoliyu.cyou:4433?sni=off&insecure=1#hysteria2-1473969939
+vless://22fa3629-21b7-4904-b800-db850decb620@146.185.143.174:443?encryption=none&security=tls&sni=fin.vip98.cfd&fp=firefox&type=ws&host=fin.vip98.cfd&path=%2F#vless-1618030372
+vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@140.150.227.51:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=us51.mech-pro.online&fp=firefox&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1615951593
+hysteria2://4291c983-c520-46ac-82cc-48f14bef573f@129.213.91.185:35013?sni=www.bing.com&insecure=1#hysteria2-1604107043
 
 ```
 
