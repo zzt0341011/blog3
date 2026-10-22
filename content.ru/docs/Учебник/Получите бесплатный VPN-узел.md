@@ -1,4 +1,4 @@
-## Бесплатные узлы vpn, обновлено 14/10/2026
+## Бесплатные узлы vpn, обновлено 22/10/2026
 
 ### Бесплатные узлы, протестированы и доступны в тот же день, просто импортируйте их в клиент sing-box, чтобы использовать
 
@@ -12,16 +12,16 @@
 
 ```
 
-vless://0de1d303-d7de-506f-8679-c4cb67e2e2cc@217.60.72.238:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=amd.com&fp=firefox&pbk=WWeAHWUVD-phmnjNJ823cer0c4CMIbEs08AhsuEZmDc&sid=a696de84963656de&type=tcp&headerType=none#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%20FB3D5F
-vless://0be0a2bf-aa20-4e52-aa5a-3d59d56b1582@31.56.18.67:2083?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dege.underground.company&fp=firefox&pbk=RAsD3YMZiEtRBEQ6hNpsyfVE9ro1M4H2AQ-CKbBjJGU&sid=7878a3f029e04e23&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40Raydikalx%20%7C%20B11067
-vless://0de1d303-d7de-0001-8679-c4cb67e2e2cc@217.60.72.238:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=amd.com&fp=qq&pbk=WWeAHWUVD-phmnjNJ823cer0c4CMIbEs08AhsuEZmDc&sid=a696de84963656de&type=tcp&headerType=none#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%205C0F2A
-vless://b98d4c6e-6770-4a31-8256-a4750cdea0e7@133.242.187.161:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=s3.ap-east-1.amazonaws.com&fp=random&pbk=0i_xAxYgSNx5NMpK2lOaWGS-CvAiD_LneYPO0MF0owo&sid=1a&type=tcp&headerType=none#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20%40Raydikalx%20%7C%206CB283
-vless://b7df9363-087b-48f7-a4ca-6e988ebf7f35@ragnarok-vpn.ru:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=amd.com&fp=edge&pbk=aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM&sid=5bfa1416&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40Raydikalx%20%7C%20F17194
-vless://fe0721ac-c577-4938-b7ca-8ab5f43bb8da@38.180.201.12:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.amazon.com&fp=random&pbk=0hIFPaEn4RdFib8_eP8HYxMywR5izEwM3JA2W1Zo8U4&sid=b390142456517acc&type=tcp&headerType=none#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20%40Raydikalx%20%7C%20B6CB80
-vless://b98d4c6e-6770-4a31-8256-a4750cdea0e7@t5.qifei.app:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=s3.ap-east-1.amazonaws.com&fp=random&pbk=0i_xAxYgSNx5NMpK2lOaWGS-CvAiD_LneYPO0MF0owo&sid=1a&type=tcp&headerType=none#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20%40Raydikalx%20%7C%20A38A7A
-vless://d388d1ac-be49-4cb6-88a8-2eeec632efe8@189.24.84.170:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.sony.com&fp=chrome&pbk=Mlc1zeT6bmVI1SikL1ZSuZv3c-RNa7qwBnOS5Wd-YwM&sid=e17daa3101&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40Raydikalx%20%7C%20C9A50A
-vless://d342d11e-d224-4463-b982-532309285094@104.26.4.2:443?encryption=none&security=tls&sni=ccc.010304.xyz&fp=chrome&type=ws&host=ccc.010304.xyz&path=%2F#CA%20%F0%9F%87%A8%F0%9F%87%A6%20%7C%20%40Raydikalx%20%7C%20846F44
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlRXIFx1RDgzQ1x1RERGOVx1RDgzQ1x1RERGQyB8IEBSYXlkaWthbHggfCBGNDgzRDQiLA0KICAiYWRkIjogImZ1anJkdC5kNmY1NGhkMWouY2MiLA0KICAicG9ydCI6ICI0NDMiLA0KICAiaWQiOiAiZDg3N2RjNmYtNzMyMy00YjQ3LWE3ZGQtMTQyMjhjYmFlODU0IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJmdWpyZHQuZDZmNTRoZDFqLmNjIiwNCiAgInBhdGgiOiAiLyIsDQogICJ0bHMiOiAidGxzIiwNCiAgInNuaSI6ICJmdWpyZHQuZDZmNTRoZDFqLmNjIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiINCn0=
+vless://074690f9-cb30-44f5-84e5-f3ce8fc6cf29@app-sh-185.spbstudentlife.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-185.spbstudentlife.com&fp=chrome&pbk=rM3p4mL72kcpvnxVRYxl5J0zPbxE2U3iZua0F29SHTQ&sid=8d942904d3e87323&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%20682
+vless://074690f9-cb30-44f5-84e5-f3ce8fc6cf29@13.143.184.155:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-185.spbstudentlife.com&fp=chrome&pbk=rM3p4mL72kcpvnxVRYxl5J0zPbxE2U3iZua0F29SHTQ&sid=8d942904d3e87323&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%20710
+vless://2e34af79-e5dc-ae2a-3393-65479f695282@46.8.120.213:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=bg1.spacevpn.space&fp=firefox&pbk=_u-Nv9dyWbkoAkklJAYQaixa60hmhbn6kZcUNhrdqW8&sid=d498984fe96ad0ab&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20HK%20%7C%20VLESS%20%7C%20752
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@202.50.253.72:19999#Rose%20%7C%20%F0%9F%87%AE%F0%9F%87%B9%20IT%20%7C%20SS%20%7C%20232
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@202.50.253.63:19999#Rose%20%7C%20%F0%9F%87%AE%F0%9F%87%B9%20IT%20%7C%20SS%20%7C%20238
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.56:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&host=jp3.yohototo.top&path=%2Ftyxyws#Rose%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20JP%20%7C%20VLESS%20%7C%20807
+vless://3e16033f-71d8-417b-abea-7756253f3c3d@da0bcdc2133654d7.tunvi.w-ert.org:32093?encryption=none&security=reality&sni=amp-api-edge.apps.apple.com&alpn=h2%2Chttp%2F1.1&fp=chrome&pbk=Jps_lXkq4doz-qvvikPlMevcR1CG3ZFRPHyAadj3Fhc&sid=ca358c46a3e9d52a&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40WhiteDNS%20%7C%20DE312%7C1.7MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-DE
+socks://Og%3D%3D@173.212.252.150:1080#%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40WhiteDNS%20%7C%20DE304%7C6.7MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-FR
+socks://Og%3D%3D@212.28.178.216:1080#%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40WhiteDNS%20%7C%20US538%7C2.8MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-US
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.64.34:22224?encryption=none&security=none&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20%7C%20%40WhiteDNS%20%7C%20GB93%7C1.7MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-GB
 
 ```
 
