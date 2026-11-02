@@ -1,4 +1,4 @@
-## Free Vpn Keys, Updated 22/10/2026
+## Free Vpn Keys, Updated 02/11/2026
 
 ### Free nodes, tested and available on the same day, just import them into the sing-box client to use
 
@@ -11,17 +11,15 @@
 * If you need stable nodes, please purchase a subscription service
 
 ```
-
-vless://074690f9-cb30-44f5-84e5-f3ce8fc6cf29@app-sh-185.spbstudentlife.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-185.spbstudentlife.com&fp=chrome&pbk=rM3p4mL72kcpvnxVRYxl5J0zPbxE2U3iZua0F29SHTQ&sid=8d942904d3e87323&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%20682
-vless://074690f9-cb30-44f5-84e5-f3ce8fc6cf29@13.143.184.155:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-185.spbstudentlife.com&fp=chrome&pbk=rM3p4mL72kcpvnxVRYxl5J0zPbxE2U3iZua0F29SHTQ&sid=8d942904d3e87323&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%20710
-vless://2e34af79-e5dc-ae2a-3393-65479f695282@46.8.120.213:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=bg1.spacevpn.space&fp=firefox&pbk=_u-Nv9dyWbkoAkklJAYQaixa60hmhbn6kZcUNhrdqW8&sid=d498984fe96ad0ab&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20HK%20%7C%20VLESS%20%7C%20752
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@202.50.253.72:19999#Rose%20%7C%20%F0%9F%87%AE%F0%9F%87%B9%20IT%20%7C%20SS%20%7C%20232
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@202.50.253.63:19999#Rose%20%7C%20%F0%9F%87%AE%F0%9F%87%B9%20IT%20%7C%20SS%20%7C%20238
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.56:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&host=jp3.yohototo.top&path=%2Ftyxyws#Rose%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20JP%20%7C%20VLESS%20%7C%20807
-vless://3e16033f-71d8-417b-abea-7756253f3c3d@da0bcdc2133654d7.tunvi.w-ert.org:32093?encryption=none&security=reality&sni=amp-api-edge.apps.apple.com&alpn=h2%2Chttp%2F1.1&fp=chrome&pbk=Jps_lXkq4doz-qvvikPlMevcR1CG3ZFRPHyAadj3Fhc&sid=ca358c46a3e9d52a&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40WhiteDNS%20%7C%20DE312%7C1.7MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-DE
-socks://Og%3D%3D@173.212.252.150:1080#%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40WhiteDNS%20%7C%20DE304%7C6.7MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-FR
-socks://Og%3D%3D@212.28.178.216:1080#%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40WhiteDNS%20%7C%20US538%7C2.8MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-US
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.64.34:22224?encryption=none&security=none&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20%7C%20%40WhiteDNS%20%7C%20GB93%7C1.7MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-GB
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
+vless://2446e2e2-1ce3-4502-9050-1dd32bacc68c@875f9760-be1a-4dfe-8c2b-3f080b5ab158.node1.runet.network:20065?encryption=none&flow=xtls-rprx-vision&security=tls&sni=875f9760-be1a-4dfe-8c2b-3f080b5ab158.node1.runet.network&fp=edge&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AADE%E5%BE%B7%E5%9B%BD%E4%B8%A8yoyapai.com
+vless://2446e2e2-1ce3-4502-9050-1dd32bacc68c@875f9760-be1a-4dfe-8c2b-3f080b5ab158.node1.runet.network:20065?encryption=none&flow=xtls-rprx-vision&security=tls&sni=875f9760-be1a-4dfe-8c2b-3f080b5ab158.node1.runet.network&fp=ios&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AADE%E5%BE%B7%E5%9B%BD%E4%B8%A8yoyapai.com
+vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?encryption=none&security=tls&alpn=h2&type=xhttp&path=%2Fkavir&mode=stream-one&extra=%7B%22noGRPCHeader%22%3Atrue%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%226%22%2C%22hKeepAlivePeriod%22%3A12%7D%2C%22headers%22%3A%7B%22User-Agent%22%3A%22Mozilla%2F5.0%28WindowsNT10.0%3BWin64%3Bx64%29AppleWebKit%2F537.36%28KHTML%2ClikeGecko%29Chrome%2F101.0.4951.67Safari%2F537.36%22%7D%7D#%F0%9F%87%B3%F0%9F%87%B1NL%E8%8D%B7%E5%85%B0%E4%B8%A8yoyapai.com
+vless://f47057d5-120d-4b42-b6d6-30469aef6813@tunell2027.crackerbinam.org:48312?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=d9eM_jy8ztZrOf3DMq1m55VQSo7bnKcG1dRnO9ktJ2Y&sid=902c315efc&type=tcp&headerType=http#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
+trojan://humanity@104.17.28.254:443?security=tls&sni=www.cordweave.com&type=ws&path=%2Fassignment#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
+trojan://humanity@104.19.0.1:443?security=tls&sni=www.cordweave.com&type=ws&path=%2Fassignment#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
+vless://3536e1fa-0850-44d1-b123-925ce12476cf@[2a14:3f87:f001:46::a]:443?encryption=none&security=tls&sni=dey.lnmarketplace.net&fp=firefox&alpn=h2&type=xhttp&host=dey.lnmarketplace.net&path=%2Fkavir&mode=stream-one#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
 ```
 
 ## Recommended Services
